@@ -1,0 +1,377 @@
+[
+  {
+    "id": "aeroriver",
+    "nome": "Aeroriver",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes"
+    ],
+    "resumo": "Integra hardware, sensores, atuadores e firmware a um veículo de efeito solo desenvolvido para a região amazônica.",
+    "tecnologias": [
+      "Firmware",
+      "C/C++",
+      "Sensores",
+      "Atuadores"
+    ],
+    "fontes": [
+      "https://aeroriverbarcovoador.vagas.solides.com.br/vaga/903374"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "arctronic",
+    "nome": "ArcTronic",
+    "unidades": [
+      {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [],
+    "resumo": "Desenvolve eletrônica microcontrolada, firmware, protótipos e jigas de teste conforme a especificação do cliente.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "Microcontroladores",
+      "PCB"
+    ],
+    "fontes": [
+      "https://www.arctronic.com.br/about"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "confluenti",
+    "nome": "Confluenti",
+    "unidades": [
+      {
+        "cidade": "Fortaleza",
+        "uf": "CE"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Transportes",
+      "Instrumentação"
+    ],
+    "resumo": "Atua em projetos de eletrônica e firmware, com experiência em equipamentos para fiscalização de trânsito e medição de velocidade.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "Metrologia"
+    ],
+    "fontes": [
+      "https://confluenti.com.br/"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "developnow",
+    "nome": "DevelopNow",
+    "unidades": [
+      {
+        "cidade": "São Carlos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve hardware e firmware sob encomenda, incluindo equipamentos de laboratório para pesquisa em eletrônica impressa.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "Controle de temperatura",
+      "Prototipagem"
+    ],
+    "fontes": [
+      "https://www.developnow.com.br/"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "eck",
+    "nome": "ECK Engenharia Eletrônica",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Indústria",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve placas e firmware sob demanda para equipamentos de medição e produtos conectados.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "STM32",
+      "PIC",
+      "ESP32",
+      "LoRaWAN",
+      "BLE"
+    ],
+    "fontes": [
+      "https://br.linkedin.com/company/eckprojetos"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "engflex",
+    "nome": "Engflex",
+    "unidades": [
+      {
+        "cidade": "Cachoeirinha",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [],
+    "resumo": "Oferece desenvolvimento de hardware e firmware para projetos de clientes.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware"
+    ],
+    "fontes": [
+      "https://engflex.tec.br/"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "espectro",
+    "nome": "ESPECTRO",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Telecomunicações",
+      "Indústria"
+    ],
+    "resumo": "Projeta placas e desenvolve firmware para microcontroladores e lógica programável em aplicações de automação e telecomunicações.",
+    "tecnologias": [
+      "Firmware",
+      "PCB",
+      "VHDL",
+      "Verilog",
+      "Microcontroladores"
+    ],
+    "fontes": [
+      "https://www.gov.br/aeb/pt-br/centrais-de-conteudo/publicacoes/catalogo-da-industria-espacial-brasileira/catalogo-de-fornecedores-do-centro-espacial-de-alcantara/2-edicao-catalogo-da-industria-espacial-brasileira.pdf/@@download/file#page=68"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "frt",
+    "nome": "FRT Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Jaboatão dos Guararapes",
+        "uf": "PE"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes"
+    ],
+    "resumo": "Desenvolve painéis eletrônicos e equipamentos de controle e segurança operacional para veículos.",
+    "tecnologias": [
+      "Painéis eletrônicos",
+      "Controle veicular"
+    ],
+    "fontes": [
+      "https://www.frt.com.br/sobre"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "gutierre",
+    "nome": "Gutierre Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [],
+    "resumo": "Desenvolve firmware e configura sistemas Linux para o hardware de produtos de clientes.",
+    "tecnologias": [
+      "Firmware",
+      "Linux embarcado",
+      "Microcontroladores"
+    ],
+    "fontes": [
+      "https://gutierre.com.br/"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "ie-tecnologia",
+    "nome": "IE Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Itajubá",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve medidores conectados para energia, água e temperatura, incluindo o firmware dos equipamentos.",
+    "tecnologias": [
+      "Firmware",
+      "Wi-Fi",
+      "LoRaWAN",
+      "Medição de energia"
+    ],
+    "fontes": [
+      "https://ietecnologia.com.br/"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "iotdata",
+    "nome": "IoTData",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Agro"
+    ],
+    "resumo": "Projeta a eletrônica e o firmware de equipamentos de telemetria para monitoramento em campo.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "Telemetria",
+      "Sensores"
+    ],
+    "fontes": [
+      "https://iotdata.com.br/"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "navitas",
+    "nome": "Navitas Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Joinville",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [],
+    "resumo": "Projeta esquemáticos e placas e desenvolve o firmware até a entrega do protótipo funcional.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "PCB",
+      "Prototipagem"
+    ],
+    "fontes": [
+      "https://navitas.ind.br/servicos/"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "novus",
+    "nome": "NOVUS",
+    "unidades": [
+      {
+        "cidade": "Canoas",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve controladores de processo e temperatura, registradores de dados e transmissores industriais.",
+    "tecnologias": [
+      "Controle de processos",
+      "Registradores de dados",
+      "PID"
+    ],
+    "fontes": [
+      "https://novus.com.br/site/",
+      "https://cdn.novusautomation.com/downloads/certificate_br040115_______item_192usr7z_202502250936216564414.pdf"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "oiton1",
+    "nome": "OitoN1",
+    "unidades": [
+      {
+        "cidade": "Florianópolis",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [],
+    "resumo": "Desenvolve eletrônica e firmware sob encomenda, da prototipagem à produção.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "C/C++",
+      "Linux embarcado",
+      "Android",
+      "RTOS"
+    ],
+    "fontes": [
+      "https://www.8n1.com.br/"
+    ],
+    "revisado_em": "2026-12-16"
+  },
+  {
+    "id": "pleiades",
+    "nome": "Pleiades",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Telecomunicações",
+      "Indústria"
+    ],
+    "resumo": "Projeta placas e desenvolve BSPs, drivers e firmware para equipamentos conectados.",
+    "tecnologias": [
+      "PCB",
+      "Firmware",
+      "CAN",
+      "Zephyr",
+      "FreeRTOS",
+      "Linux embarcado",
+      "LoRaWAN"
+    ],
+    "fontes": [
+      "https://pleiades.com.br/"
+    ],
+    "revisado_em": "2026-12-16"
+  }
+]

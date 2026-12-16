@@ -10,9 +10,17 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-UFS = set("AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO".split())
+UFS = {
+    "AC": "Acre", "AL": "Alagoas", "AM": "Amazonas", "AP": "Amapá",
+    "BA": "Bahia", "CE": "Ceará", "DF": "Distrito Federal", "ES": "Espírito Santo",
+    "GO": "Goiás", "MA": "Maranhão", "MG": "Minas Gerais", "MS": "Mato Grosso do Sul",
+    "MT": "Mato Grosso", "PA": "Pará", "PB": "Paraíba", "PE": "Pernambuco",
+    "PI": "Piauí", "PR": "Paraná", "RJ": "Rio de Janeiro", "RN": "Rio Grande do Norte",
+    "RO": "Rondônia", "RR": "Roraima", "RS": "Rio Grande do Sul", "SC": "Santa Catarina",
+    "SE": "Sergipe", "SP": "São Paulo", "TO": "Tocantins",
+}
 TIPOS = {"Produto próprio", "Projetos para terceiros", "Ambos"}
-CAMPOS = {"nome", "unidades", "atuacao", "setores", "resumo", "tecnologias", "fontes", "revisado_em"}
+CAMPOS = {"id", "nome", "unidades", "atuacao", "setores", "resumo", "tecnologias", "fontes", "revisado_em"}
 
 
 def normalizar(texto):
@@ -31,6 +39,8 @@ def texto(valor):
 
 def validar(ficha):
     conferir(isinstance(ficha, dict) and set(ficha) == CAMPOS, "campos ausentes ou desconhecidos")
+    conferir(texto(ficha["id"]) and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", ficha["id"]),
+             "id inválido (exemplo: ie-tecnologia)")
     for campo in ("nome", "resumo", "atuacao", "revisado_em"):
         conferir(texto(ficha[campo]), f"revise {campo}")
     conferir(ficha["atuacao"] in TIPOS, "tipo de atuação inválido")
@@ -57,20 +67,23 @@ def validar(ficha):
 
 
 def carregar():
-    fichas = {}
-    nomes = set()
-    for path in sorted((ROOT / "empresas").glob("*.json")):
+    arquivo = ROOT / "empresas.json"
+    conferir(not any((ROOT / "empresas").glob("*.json")),
+             "há fichas no diretório antigo empresas/. Migre os registros para empresas.json")
+    fichas = json.loads(arquivo.read_text(encoding="utf-8"))
+    conferir(isinstance(fichas, list), "empresas.json deve conter uma lista de empresas")
+    ids, nomes = set(), set()
+    for posicao, ficha in enumerate(fichas, 1):
         try:
-            conferir(re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", path.stem), "nome de arquivo inválido")
-            ficha = json.loads(path.read_text(encoding="utf-8"))
             validar(ficha)
             nome = normalizar(ficha["nome"])
-            conferir(nome not in nomes, "empresa já cadastrada")
+            conferir(ficha["id"] not in ids, f"id repetido: {ficha['id']}")
+            conferir(nome not in nomes, f"empresa repetida: {ficha['nome']}")
+            ids.add(ficha["id"])
             nomes.add(nome)
-            fichas[path.stem] = ficha
-        except (ValueError, TypeError) as erro:
-            raise ValueError(f"{path.name} — {erro}") from erro
-    return sorted(fichas.items(), key=lambda item: normalizar(item[1]["nome"]))
+        except ValueError as erro:
+            raise ValueError(f"empresas.json, empresa {posicao} — {erro}") from erro
+    return sorted(fichas, key=lambda ficha: normalizar(ficha["nome"]))
 
 
 def locais(ficha):
@@ -81,12 +94,12 @@ def atributo(valor):
     return escape(json.dumps(valor, ensure_ascii=False), quote=True)
 
 
-def cartao(slug, f):
+def cartao(f):
     setores = f["setores"]
     tags = "".join(f"<li>{escape(tag)}</li>" for tag in f["tecnologias"])
     links = " · ".join(f'<a href="{escape(url)}">Fonte {i}</a>' for i, url in enumerate(f["fontes"], 1))
     data = date.fromisoformat(f["revisado_em"]).strftime("%d/%m/%Y")
-    return f"""<article id="{slug}" data-ufs="{atributo([u['uf'] for u in f['unidades']])}" data-setores="{atributo(setores)}" data-tipo="{escape(f['atuacao'])}">
+    return f"""<article id="{f['id']}" data-ufs="{atributo([u['uf'] for u in f['unidades']])}" data-setores="{atributo(setores)}" data-tipo="{escape(f['atuacao'])}">
   <p class="local">{escape(" · ".join(locais(f)))}</p>
   <h3>{escape(f['nome'])}</h3>
   <p class="tipo">{escape(f['atuacao'])}</p>
@@ -97,24 +110,50 @@ def cartao(slug, f):
 </article>"""
 
 
+def catalogo_por_estado(registros):
+    por_uf = {}
+    for ficha in registros:
+        cidades = {}
+        for unidade in ficha["unidades"]:
+            cidades.setdefault(unidade["uf"], []).append(unidade["cidade"])
+        for uf, nomes in cidades.items():
+            por_uf.setdefault(uf, []).append((ficha, sorted(nomes, key=normalizar)))
+
+    estados = sorted(por_uf, key=lambda uf: normalizar(UFS[uf]))
+
+    def indice(arquivo):
+        return " · ".join(
+            f"[{UFS[uf]} ({len(por_uf[uf])})]({arquivo}#uf-{uf.lower()})"
+            for uf in estados
+        ) or "Aguardando a primeira ficha."
+
+    linhas = ["# Empresas por estado", "", "Escolha o estado da equipe de desenvolvimento. Clique no nome de uma empresa para abrir a fonte técnica.", "",
+              indice(""), ""]
+    for uf in estados:
+        linhas.extend([f'<a name="uf-{uf.lower()}"></a>', "", f"## {UFS[uf]} ({uf})", "",
+                       "<table>", "<tr><th>Empresa</th><th>Cidade</th><th>Atuação</th><th>O que desenvolve</th></tr>"])
+        for ficha, cidades in por_uf[uf]:
+            fonte = escape(ficha["fontes"][0])
+            linhas.append(f'<tr><td><a href="{fonte}">{escape(ficha["nome"])}</a></td>'
+                          f'<td>{escape(", ".join(cidades))}</td><td>{escape(ficha["atuacao"])}</td>'
+                          f'<td>{escape(ficha["resumo"])}</td></tr>')
+        linhas.extend(["</table>", "", "[↑ Escolher outro estado](#empresas-por-estado)", ""])
+    return indice("CATALOGO.md"), "\n".join(linhas)
+
+
 def gerar():
     registros = carregar()
-    linhas = ["<table>", "<tr><th>Empresa</th><th>Unidade</th><th>Atuação</th><th>O que desenvolve</th></tr>"]
-    for slug, f in registros:
-        linhas.append(f'<tr><td><a href="empresas/{slug}.json">{escape(f["nome"])}</a></td>'
-                      f'<td>{escape(", ".join(locais(f)))}</td><td>{escape(f["atuacao"])}</td>'
-                      f'<td>{escape(f["resumo"])}</td></tr>')
-    linhas.append("</table>")
+    indice, catalogo = catalogo_por_estado(registros)
     readme = ROOT / "README.md"
     inicio, fim = "<!-- catalogo:inicio -->", "<!-- catalogo:fim -->"
     atual = readme.read_text(encoding="utf-8")
     conferir(atual.count(inicio) == atual.count(fim) == 1 and atual.index(inicio) < atual.index(fim),
              "revise os marcadores no README")
-    novo = atual.split(inicio)[0] + inicio + "\n\n" + "\n".join(linhas) + "\n\n" + fim + atual.split(fim)[1]
+    novo = atual.split(inicio)[0] + inicio + "\n\n" + indice + "\n\n" + fim + atual.split(fim)[1]
     modelo = (ROOT / "site/modelo.html").read_text(encoding="utf-8")
     conferir(modelo.count("<!-- fichas -->") == 1, "revise o marcador do HTML")
-    html = modelo.replace("<!-- fichas -->", "\n".join(cartao(s, f) for s, f in registros))
-    return {readme: novo, ROOT / "docs/index.html": html}
+    html = modelo.replace("<!-- fichas -->", "\n".join(cartao(ficha) for ficha in registros))
+    return {readme: novo, ROOT / "CATALOGO.md": catalogo, ROOT / "docs/index.html": html}
 
 
 def main():

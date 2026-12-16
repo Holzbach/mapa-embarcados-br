@@ -16,21 +16,22 @@ Prefira documentação de produto, página de engenharia, estudo de caso, catál
 
 ## Alterar as fichas por pull request
 
-1. Procure o nome e as unidades da empresa em `empresas/` para evitar duplicatas.
-2. Para uma inclusão, copie uma ficha semelhante. Use o nome da empresa em minúsculas, sem acentos, com hífens entre palavras, por exemplo `navitas.json`. Para correções, edite o arquivo existente.
+1. Abra [empresas.json](empresas.json). Procure pelo nome da empresa ou por seu identificador.
+2. Para incluir uma empresa, acrescente um objeto à lista, seguindo uma ficha existente. Para uma correção ou mudança de nome, edite o objeto e conserve seu `id`. O gerador ordena as páginas em memória, então você pode acrescentar a ficha no final do JSON.
 3. Preencha os campos abaixo. Uma ficha pode abranger mais de uma unidade. Crie linhas separadas em `unidades` para cada par de cidade e UF.
 4. Na raiz, execute `python3 scripts/gerar.py` e depois `python3 scripts/gerar.py --check`. Abra `docs/index.html` e procure pela empresa.
-5. Inclua a ficha, o README e o HTML atualizados no pull request. Se houver uma issue associada, mencione-a na descrição com `Closes #123`, substituindo 123 pelo número correspondente.
+5. Inclua `empresas.json` e os arquivos atualizados pelo gerador (README, CATALOGO.md e HTML) no pull request. Se houver uma issue associada, mencione-a na descrição com `Closes #123`, substituindo 123 pelo número correspondente.
 
 | Campo | Como preencher |
 |---|---|
+| `id` | Identificador estável e único, em letras minúsculas sem acento, dígitos e hífens (exemplo: `ie-tecnologia`). |
 | `nome` | Nome público da empresa. |
 | `unidades` | Lista de objetos com `cidade` e `uf`. Use a sigla oficial da UF. |
 | `atuacao` | Use exatamente `Produto próprio`, `Projetos para terceiros` ou `Ambos`. Registre apenas os modelos que as fontes documentam. |
 | `resumo` | Uma frase sobre o que a equipe desenvolve, de preferência com um produto ou aplicação. |
 | `setores` | Lista de mercados atendidos. Reutilize termos existentes, como `Transportes`, `Indústria` e `Energia`. Use `[]` se desconhecidos. |
 | `tecnologias` | Lista de tecnologias ou competências documentadas, como `Firmware`, `CAN` ou `Linux embarcado`. Use `[]` se desconhecidas. |
-| `fontes` | Uma ou mais URLs públicas que, em conjunto, sustentem a ficha. |
+| `fontes` | Uma ou mais URLs públicas que, em conjunto, sustentem a ficha. O catálogo por estado usa a primeira como link da empresa. |
 | `revisado_em` | Dia em que as referências foram conferidas, no formato YYYY-MM-DD. |
 
 ## Manter o site
