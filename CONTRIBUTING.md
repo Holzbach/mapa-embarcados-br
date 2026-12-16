@@ -14,6 +14,12 @@ Informe a cidade da equipe técnica. Um endereço comercial isolado é insuficie
 
 Prefira documentação de produto, página de engenharia, estudo de caso, catálogo institucional ou vaga publicada pela própria organização. Descreva a atividade em suas palavras e cite URLs diretas. Cadastre tecnologias apenas quando a fonte as associar à empresa. Deixe setores ou tecnologias em branco quando faltarem informações.
 
+## Revisar cadastros importados
+
+As fichas provenientes do Guia de Sistemas Embarcados conservam o município e a UF informados pela comunidade. Cada ocorrência tem em `fontes` um link permanente para a linha de origem. Links institucionais herdados também devem ser conferidos. A data marca a consulta às referências disponíveis. A lista `pendencias` indica o trabalho de verificação restante.
+
+Para resolver uma pendência, consulte uma fonte que documente a atividade local, atualize o campo correspondente, acrescente a referência e remova a pendência resolvida. Use a data da nova consulta em `revisado_em`. Quando a lista estiver vazia, o aviso desaparece.
+
 ## Alterar as fichas por pull request
 
 1. Abra [empresas.json](empresas.json). Procure pelo nome da empresa ou por seu identificador.
@@ -27,11 +33,12 @@ Prefira documentação de produto, página de engenharia, estudo de caso, catál
 | `id` | Identificador estável e único, em letras minúsculas sem acento, dígitos e hífens (exemplo: `ie-tecnologia`). |
 | `nome` | Nome público da empresa. |
 | `unidades` | Lista de objetos com `cidade` e `uf`. Use a sigla oficial da UF. |
-| `atuacao` | Use exatamente `Produto próprio`, `Projetos para terceiros` ou `Ambos`. Registre apenas os modelos que as fontes documentam. |
-| `resumo` | Uma frase sobre o que a equipe desenvolve, de preferência com um produto ou aplicação. |
+| `atuacao` | Use exatamente `Produto próprio`, `Projetos para terceiros` ou `Ambos`. Se a atuação for desconhecida, use `null` e registre `atuação` nas pendências. |
+| `resumo` | Uma frase sobre o que a equipe desenvolve, de preferência com um produto ou aplicação. Se desconhecido, use `null` e registre `resumo` nas pendências. |
 | `setores` | Lista de mercados atendidos. Reutilize termos existentes, como `Transportes`, `Indústria` e `Energia`. Use `[]` se desconhecidos. |
 | `tecnologias` | Lista de tecnologias ou competências documentadas, como `Firmware`, `CAN` ou `Linux embarcado`. Use `[]` se desconhecidas. |
 | `fontes` | Uma ou mais URLs públicas que, em conjunto, sustentem a ficha. O catálogo por estado usa a primeira como link da empresa. |
+| `pendencias` | Lista opcional de campos ou observações para revisão manual. |
 | `revisado_em` | Dia em que as referências foram conferidas, no formato YYYY-MM-DD. |
 
 ## Manter o site

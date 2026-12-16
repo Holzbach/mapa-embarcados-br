@@ -6,9 +6,11 @@ Conheça as equipes que desenvolvem hardware, firmware e software embarcado no B
 
 <!-- catalogo:inicio -->
 
-[Amazonas (1)](CATALOGO.md#uf-am) · [Ceará (1)](CATALOGO.md#uf-ce) · [Minas Gerais (2)](CATALOGO.md#uf-mg) · [Paraná (1)](CATALOGO.md#uf-pr) · [Pernambuco (1)](CATALOGO.md#uf-pe) · [Rio Grande do Sul (3)](CATALOGO.md#uf-rs) · [Santa Catarina (2)](CATALOGO.md#uf-sc) · [São Paulo (4)](CATALOGO.md#uf-sp)
+[Amazonas (10)](CATALOGO.md#uf-am) · [Ceará (2)](CATALOGO.md#uf-ce) · [Distrito Federal (1)](CATALOGO.md#uf-df) · [Espírito Santo (2)](CATALOGO.md#uf-es) · [Minas Gerais (49)](CATALOGO.md#uf-mg) · [Paraná (10)](CATALOGO.md#uf-pr) · [Pernambuco (3)](CATALOGO.md#uf-pe) · [Rio de Janeiro (3)](CATALOGO.md#uf-rj) · [Rio Grande do Norte (1)](CATALOGO.md#uf-rn) · [Rio Grande do Sul (6)](CATALOGO.md#uf-rs) · [Santa Catarina (10)](CATALOGO.md#uf-sc) · [São Paulo (136)](CATALOGO.md#uf-sp)
 
 <!-- catalogo:fim -->
+
+A data de conferência indica quando a fonte foi consultada. As fichas importadas do Guia de Sistemas Embarcados mostram quais informações precisam de verificação manual.
 
 ## Como contribuir
 

@@ -1,6 +1,7 @@
 [
   {
-    "id": "aeroriver",
+    "id": 2,
+    "slug": "aeroriver",
     "nome": "Aeroriver",
     "unidades": [
       {
@@ -25,7 +26,8 @@
     "revisado_em": "2026-12-16"
   },
   {
-    "id": "arctronic",
+    "id": 10,
+    "slug": "arctronic",
     "nome": "ArcTronic",
     "unidades": [
       {
@@ -45,10 +47,14 @@
     "fontes": [
       "https://www.arctronic.com.br/about"
     ],
-    "revisado_em": "2026-12-16"
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "setores"
+    ]
   },
   {
-    "id": "confluenti",
+    "id": 37,
+    "slug": "confluenti",
     "nome": "Confluenti",
     "unidades": [
       {
@@ -73,7 +79,8 @@
     "revisado_em": "2026-12-16"
   },
   {
-    "id": "developnow",
+    "id": 41,
+    "slug": "developnow",
     "nome": "DevelopNow",
     "unidades": [
       {
@@ -98,7 +105,8 @@
     "revisado_em": "2026-12-16"
   },
   {
-    "id": "eck",
+    "id": 52,
+    "slug": "eck",
     "nome": "ECK Engenharia Eletrônica",
     "unidades": [
       {
@@ -127,7 +135,8 @@
     "revisado_em": "2026-12-16"
   },
   {
-    "id": "engflex",
+    "id": 63,
+    "slug": "engflex",
     "nome": "Engflex",
     "unidades": [
       {
@@ -145,10 +154,14 @@
     "fontes": [
       "https://engflex.tec.br/"
     ],
-    "revisado_em": "2026-12-16"
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "setores"
+    ]
   },
   {
-    "id": "espectro",
+    "id": 64,
+    "slug": "espectro",
     "nome": "ESPECTRO",
     "unidades": [
       {
@@ -175,7 +188,8 @@
     "revisado_em": "2026-12-16"
   },
   {
-    "id": "frt",
+    "id": 78,
+    "slug": "frt",
     "nome": "FRT Tecnologia",
     "unidades": [
       {
@@ -198,7 +212,8 @@
     "revisado_em": "2026-12-16"
   },
   {
-    "id": "gutierre",
+    "id": 86,
+    "slug": "gutierre",
     "nome": "Gutierre Tecnologia",
     "unidades": [
       {
@@ -217,10 +232,14 @@
     "fontes": [
       "https://gutierre.com.br/"
     ],
-    "revisado_em": "2026-12-16"
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "setores"
+    ]
   },
   {
-    "id": "ie-tecnologia",
+    "id": 98,
+    "slug": "ie-tecnologia",
     "nome": "IE Tecnologia",
     "unidades": [
       {
@@ -246,7 +265,8 @@
     "revisado_em": "2026-12-16"
   },
   {
-    "id": "iotdata",
+    "id": 105,
+    "slug": "iotdata",
     "nome": "IoTData",
     "unidades": [
       {
@@ -272,7 +292,8 @@
     "revisado_em": "2026-12-16"
   },
   {
-    "id": "navitas",
+    "id": 137,
+    "slug": "navitas",
     "nome": "Navitas Tecnologia",
     "unidades": [
       {
@@ -292,10 +313,14 @@
     "fontes": [
       "https://navitas.ind.br/servicos/"
     ],
-    "revisado_em": "2026-12-16"
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "setores"
+    ]
   },
   {
-    "id": "novus",
+    "id": 143,
+    "slug": "novus",
     "nome": "NOVUS",
     "unidades": [
       {
@@ -316,12 +341,15 @@
     ],
     "fontes": [
       "https://novus.com.br/site/",
-      "https://cdn.novusautomation.com/downloads/certificate_br040115_______item_192usr7z_202502250936216564414.pdf"
+      "https://cdn.novusautomation.com/downloads/certificate_br040115_______item_192usr7z_202502250936216564414.pdf",
+      "https://www.novus.com.br/site/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L249"
     ],
     "revisado_em": "2026-12-16"
   },
   {
-    "id": "oiton1",
+    "id": 144,
+    "slug": "oiton1",
     "nome": "OitoN1",
     "unidades": [
       {
@@ -343,10 +371,14 @@
     "fontes": [
       "https://www.8n1.com.br/"
     ],
-    "revisado_em": "2026-12-16"
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "setores"
+    ]
   },
   {
-    "id": "pleiades",
+    "id": 159,
+    "slug": "pleiades",
     "nome": "Pleiades",
     "unidades": [
       {
@@ -373,5 +405,5750 @@
       "https://pleiades.com.br/"
     ],
     "revisado_em": "2026-12-16"
+  },
+  {
+    "id": 9,
+    "slug": "aoc",
+    "nome": "AOC",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.aoc.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L53",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L427"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "cits",
+    "nome": "CITS",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.cits.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L54"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 79,
+    "slug": "fundacao-paulo-feitosa",
+    "nome": "Fundação Paulo Feitosa",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://fpftech.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L55"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 85,
+    "slug": "grupo-icts",
+    "nome": "Grupo ICTS",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.grupoicts.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L56"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 106,
+    "slug": "iotech-automacao",
+    "nome": "iotech Automação",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.iotechautomacao.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L57"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 102,
+    "slug": "instituto-eldorado",
+    "nome": "Instituto Eldorado",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.eldorado.org.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L58",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L320"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 109,
+    "slug": "itriad",
+    "nome": "itriad",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.itriad.org.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L59"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 174,
+    "slug": "samsung",
+    "nome": "Samsung",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.samsung.com/br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L60",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L332"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 183,
+    "slug": "sidia",
+    "nome": "Sidia",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.sidia.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L61"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 54,
+    "slug": "eletra-industria-e-comercio-de-medidores-eletricos",
+    "nome": "ELETRA INDUSTRIA E COMERCIO DE MEDIDORES ELETRICOS",
+    "unidades": [
+      {
+        "cidade": "Eusébio",
+        "uf": "CE"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.eletraenergy.com/br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L73"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 65,
+    "slug": "ewave-do-brasil",
+    "nome": "Ewave do Brasil",
+    "unidades": [
+      {
+        "cidade": "Brasília",
+        "uf": "DF"
+      },
+      {
+        "cidade": "Vitória",
+        "uf": "ES"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.ewave.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L81",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L89"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 96,
+    "slug": "iddtek",
+    "nome": "Iddtek",
+    "unidades": [
+      {
+        "cidade": "Vitória",
+        "uf": "ES"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://iddtek.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L90"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "bysat",
+    "nome": "Bysat",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://site.bysat.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L114"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 42,
+    "slug": "devex-hexagon",
+    "nome": "Devex/Hexagon",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://hexagon.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L115"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 62,
+    "slug": "engetron",
+    "nome": "Engetron",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.engetron.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L116"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 59,
+    "slug": "empresa1",
+    "nome": "Empresa1",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.empresa1.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L117"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 93,
+    "slug": "htp",
+    "nome": "HTP",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.htp.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L118"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 124,
+    "slug": "logpyx",
+    "nome": "LogPyx",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.logpyx.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L119"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 127,
+    "slug": "maxtrack",
+    "nome": "Maxtrack",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://maxtrack.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L120"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 132,
+    "slug": "metrum",
+    "nome": "Metrum",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://memt.com.br",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L121"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 130,
+    "slug": "mestria",
+    "nome": "Mestria",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.mestria.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L122"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 136,
+    "slug": "nansen",
+    "nome": "Nansen",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://nansen.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L123"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 139,
+    "slug": "neocontrol",
+    "nome": "Neocontrol",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.neocontrol.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L124"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 160,
+    "slug": "polsec",
+    "nome": "PolSec",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://polsec.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L125"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 176,
+    "slug": "sascar-contagem",
+    "nome": "Sascar Contagem",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.sascar.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L126"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "confirmar o município: o guia lista Belo Horizonte e cita Contagem no nome"
+    ]
+  },
+  {
+    "id": 182,
+    "slug": "seva",
+    "nome": "Seva",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.seva.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L127"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 187,
+    "slug": "sitrack",
+    "nome": "Sitrack",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://sitrack.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L128"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "validar o endereço institucional normalizado"
+    ]
+  },
+  {
+    "id": 193,
+    "slug": "strider",
+    "nome": "Strider",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://strider.ag/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L129"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 194,
+    "slug": "tacom",
+    "nome": "Tacom",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.tacom.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L130"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 218,
+    "slug": "unidata-automacao",
+    "nome": "Unidata Automação",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://unidataautomacao.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L131"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "altran",
+    "nome": "Altran",
+    "unidades": [
+      {
+        "cidade": "Betim",
+        "uf": "MG"
+      },
+      {
+        "cidade": "Hortolândia",
+        "uf": "SP"
+      },
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://altran.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L135",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L364",
+      "https://www.altran.com/pt/pt-pt/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L425"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 134,
+    "slug": "msx-international",
+    "nome": "MSX International",
+    "unidades": [
+      {
+        "cidade": "Betim",
+        "uf": "MG"
+      },
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.msxi.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L136",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L462"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "ativa-solucoes-tecnologicas",
+    "nome": "ATIVA Soluções Tecnológicas",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.ativasolucoes.com.br",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L140"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "biquad-broadcast",
+    "nome": "Biquad Broadcast",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://biquadbroadcast.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L141"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "ccn-telecom",
+    "nome": "CCN Telecom",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://ccntelecom.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L142"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 49,
+    "slug": "dometek",
+    "nome": "Dometek",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.dometek.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L143"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 70,
+    "slug": "exsto",
+    "nome": "Exsto",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.exsto.com.br",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L144"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "validar o endereço institucional normalizado"
+    ]
+  },
+  {
+    "id": 91,
+    "slug": "hitachi-kokusai-linear",
+    "nome": "Hitachi Kokusai Linear",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.hitachi-linear.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L145"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 99,
+    "slug": "inatel-competence-center",
+    "nome": "Inatel Competence Center",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.inatel.br/icc/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L146"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 103,
+    "slug": "intelbras",
+    "nome": "Intelbras",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      },
+      {
+        "cidade": "Florianópolis",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.intelbras.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L147",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L282"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 104,
+    "slug": "intelliges",
+    "nome": "Intelliges",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.intelliges.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L148"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 112,
+    "slug": "jfl-alarmes",
+    "nome": "JFL Alarmes",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.jfl.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L149"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 120,
+    "slug": "kva",
+    "nome": "KVA",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.kva.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L150"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 121,
+    "slug": "leucotron",
+    "nome": "Leucotron",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.leucotron.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L151"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 123,
+    "slug": "lider",
+    "nome": "Lider",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.lidermg.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L152"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 125,
+    "slug": "lumenx",
+    "nome": "Lumenx",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://lumenx.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L153"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 141,
+    "slug": "nice",
+    "nome": "Nice",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.nice.com.br",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L154"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "validar o endereço institucional normalizado"
+    ]
+  },
+  {
+    "id": 153,
+    "slug": "pd-solucoes",
+    "nome": "PD Soluções",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.pdsolucoes.com.br",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L155"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "validar o endereço institucional normalizado"
+    ]
+  },
+  {
+    "id": 157,
+    "slug": "pixel-ti",
+    "nome": "Pixel TI",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.pixelti.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L156"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 173,
+    "slug": "rwtech",
+    "nome": "RWTECH",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.rwtech.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L157"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 175,
+    "slug": "sanders",
+    "nome": "Sanders",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://sandersdobrasil.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L158"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 179,
+    "slug": "senai-cdtsve-stefan-bogdan-salej",
+    "nome": "Senai CDTSVE Stefan Bogdan Salej",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www7.fiemg.com.br/regionais/sul/unidade/senai-santa-rita-do-sapucai-cdtsve-stefan-bogdan-salej",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L159"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 180,
+    "slug": "sense",
+    "nome": "Sense",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.sense.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L160"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 204,
+    "slug": "think-technology",
+    "nome": "Think Technology",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.tkth.com.br",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L161"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 214,
+    "slug": "tsda",
+    "nome": "TSDA",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.tsda.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L162"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 201,
+    "slug": "teletronix",
+    "nome": "Teletronix",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://teletronix.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L163"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 223,
+    "slug": "volt",
+    "nome": "Volt",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://volt.ind.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L164"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 156,
+    "slug": "philips",
+    "nome": "Philips",
+    "unidades": [
+      {
+        "cidade": "Varginha",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.philips.com.br/healthcare/resources/landing/varginha",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L168"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 185,
+    "slug": "signify-philips-light",
+    "nome": "Signify (Philips Light)",
+    "unidades": [
+      {
+        "cidade": "Varginha",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.signify.com/pt-br",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L169"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 77,
+    "slug": "fortron-tecnologia-agricola",
+    "nome": "Fortron Tecnologia Agrícola",
+    "unidades": [
+      {
+        "cidade": "Campo Mourão",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L185"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "localizar o site institucional"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "auro-tecnologia",
+    "nome": "Auro Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.aurotecnologia.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L189"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 66,
+    "slug": "exati-tecnologia",
+    "nome": "Exati Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://exati.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L190"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 74,
+    "slug": "fiscateltech",
+    "nome": "FiscatelTech",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.fiscaltech.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L191"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 94,
+    "slug": "human-robotics",
+    "nome": "Human Robotics",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.humanrobotics.io/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L192"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 206,
+    "slug": "topdata",
+    "nome": "TopData",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.topdata.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L193"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 151,
+    "slug": "parque-tecnologico-itaipu-pti",
+    "nome": "Parque Tecnologico Itaipú (PTI)",
+    "unidades": [
+      {
+        "cidade": "Foz do Iguaçu",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.pti.org.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L198"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 212,
+    "slug": "trimble-inc",
+    "nome": "Trimble Inc.",
+    "unidades": [
+      {
+        "cidade": "Londrina",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.trimble.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L202"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 89,
+    "slug": "henry",
+    "nome": "Henry",
+    "unidades": [
+      {
+        "cidade": "Pinhais",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.henry.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L206"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 72,
+    "slug": "fiat-chrysler-automobiles",
+    "nome": "Fiat Chrysler Automobiles",
+    "unidades": [
+      {
+        "cidade": "Goiana",
+        "uf": "PE"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.fiat.com.br/institucional/trabalhe_conosco.html",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L214"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "cesar",
+    "nome": "Cesar",
+    "unidades": [
+      {
+        "cidade": "Recife",
+        "uf": "PE"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.cesar.org.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L218"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 133,
+    "slug": "mirakulo-software-ltda",
+    "nome": "Mirakulo Software Ltda",
+    "unidades": [
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.tqtvd.com/novo/br/sobre.html",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L230"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 88,
+    "slug": "halliburton",
+    "nome": "Halliburton",
+    "unidades": [
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.halliburton.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L231"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 171,
+    "slug": "rio-analytics",
+    "nome": "Rio Analytics",
+    "unidades": [
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://rioanalytics.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L232"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 221,
+    "slug": "valle-solucoes",
+    "nome": "Valle Soluções",
+    "unidades": [
+      {
+        "cidade": "Guamaré",
+        "uf": "RN"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.vallesolucoes.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L240"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 67,
+    "slug": "exatron",
+    "nome": "EXATRON",
+    "unidades": [
+      {
+        "cidade": "Canoas",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.exatron.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L248"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 163,
+    "slug": "premium-industria-eletronica-ltda",
+    "nome": "Premium Indústria Eletrônica LTDA",
+    "unidades": [
+      {
+        "cidade": "Caxias do Sul",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.premiumtecnologia.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L253"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 149,
+    "slug": "ossystems",
+    "nome": "OSSystems",
+    "unidades": [
+      {
+        "cidade": "Pelotas",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.ossystems.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L257"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 61,
+    "slug": "enersonic-ltda",
+    "nome": "ENERSONIC LTDA",
+    "unidades": [
+      {
+        "cidade": "Blumenau",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L273"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "localizar o site institucional"
+    ]
+  },
+  {
+    "id": 199,
+    "slug": "teksea",
+    "nome": "TekSea",
+    "unidades": [
+      {
+        "cidade": "Blumenau",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://teksea.net/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L274"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 186,
+    "slug": "sistema-info",
+    "nome": "Sistema Info",
+    "unidades": [
+      {
+        "cidade": "Criciúma",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://sistemainfo.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L278"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 172,
+    "slug": "rossetti-equipamentos-rodoviarios",
+    "nome": "Rossetti Equipamentos Rodoviários",
+    "unidades": [
+      {
+        "cidade": "Florianópolis",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.rossetti.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L283"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 177,
+    "slug": "scc4",
+    "nome": "SCC4",
+    "unidades": [
+      {
+        "cidade": "Florianópolis",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.scc4.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L284"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 225,
+    "slug": "weg",
+    "nome": "WEG",
+    "unidades": [
+      {
+        "cidade": "Jaraguá do Sul",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.weg.net/institutional/BR/pt/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L288"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "ageon",
+    "nome": "Ageon",
+    "unidades": [
+      {
+        "cidade": "Palhoça",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.ageon.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L292"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "biosensor",
+    "nome": "Biosensor",
+    "unidades": [
+      {
+        "cidade": "Americana",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.biosensor.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L300"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 209,
+    "slug": "treetech-sistemas-digitais-ltda",
+    "nome": "Treetech Sistemas Digitais Ltda",
+    "unidades": [
+      {
+        "cidade": "Atibaia",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://treetech.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L304"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 146,
+    "slug": "omnilink",
+    "nome": "Omnilink",
+    "unidades": [
+      {
+        "cidade": "Barueri",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.omnilink.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L308"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 92,
+    "slug": "honeywell",
+    "nome": "Honeywell",
+    "unidades": [
+      {
+        "cidade": "Barueri",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.honeywell.com/en-us/global/pt-br",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L309"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "agrosmart",
+    "nome": "Agrosmart",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://agrosmart.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L313"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "bosch",
+    "nome": "Bosch",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.bosch.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L314"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "ci-t",
+    "nome": "CI&T",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://br.ciandt.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L315"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "cnpem",
+    "nome": "CNPEM",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://cnpem.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L316"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 48,
+    "slug": "dma-ind-e-tecnologia",
+    "nome": "DMA Ind. e Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.dma.ind.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L317"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 90,
+    "slug": "hensys",
+    "nome": "Hensys",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.hensys.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L318"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 97,
+    "slug": "idea-electronic-systems",
+    "nome": "Idea! Electronic Systems",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.idea-ip.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L319"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 116,
+    "slug": "kasco-pesquisa-e-desenvolvimento",
+    "nome": "Kasco Pesquisa e Desenvolvimento",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.kascosys.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L321"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 118,
+    "slug": "kryptus",
+    "nome": "Kryptus",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.kryptus.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L322"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 128,
+    "slug": "mecatron",
+    "nome": "Mecatron",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.mecatron.org.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L323"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 135,
+    "slug": "multitech",
+    "nome": "MultiTech",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.multittech.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L324"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 148,
+    "slug": "onerf-networks",
+    "nome": "OneRF Networks",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.onerf.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L325"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 150,
+    "slug": "padtec",
+    "nome": "Padtec",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.padtec.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L326"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 158,
+    "slug": "planeta-informatica",
+    "nome": "Planeta Informática",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.planeta.inf.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L327"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 161,
+    "slug": "positron-stoneridge",
+    "nome": "Pósitron - Stoneridge",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.positron.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L328"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "conferir a relação com Stoneridge antes de unir as fichas"
+    ]
+  },
+  {
+    "id": 165,
+    "slug": "profusion",
+    "nome": "Profusion",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://profusion.mobi/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L329"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 190,
+    "slug": "start-lighting-division",
+    "nome": "Start Lighting Division",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.star.ind.br/site/pt/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L330"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 192,
+    "slug": "stoneridge",
+    "nome": "Stoneridge",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.stoneridge.com/careers/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L331"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "conferir a relação com Pósitron antes de unir as fichas"
+    ]
+  },
+  {
+    "id": 195,
+    "slug": "tarvos",
+    "nome": "Tarvos",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://tarvos.ag/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L333"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 202,
+    "slug": "tesybras",
+    "nome": "Tesybras",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://tesybras.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L334"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 208,
+    "slug": "transdata",
+    "nome": "Transdata",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.itstransdata.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L335"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 216,
+    "slug": "udev",
+    "nome": "uDEV",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.udev.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L336"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 219,
+    "slug": "v2com",
+    "nome": "V2COM",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://v2com.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L337"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 222,
+    "slug": "vital-tech",
+    "nome": "Vital Tech",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://vitaltech.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L338"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 224,
+    "slug": "von-braun-labs",
+    "nome": "Von Braun Labs",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.vonbraunlabs.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L339"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 50,
+    "slug": "driller",
+    "nome": "Driller",
+    "unidades": [
+      {
+        "cidade": "Carapicuíba",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://driller.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L343"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "cnz-engenharia-eletronica",
+    "nome": "CNZ Engenharia Eletrônica",
+    "unidades": [
+      {
+        "cidade": "Cotia",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.cnz.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L347"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 213,
+    "slug": "trw-automotive",
+    "nome": "TRW Automotive",
+    "unidades": [
+      {
+        "cidade": "Diadema",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L351"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "localizar o site institucional"
+    ]
+  },
+  {
+    "id": 169,
+    "slug": "quimis-aparelhos-cientificos",
+    "nome": "Quimis Aparelhos Científicos",
+    "unidades": [
+      {
+        "cidade": "Diadema",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.quimis.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L352"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 188,
+    "slug": "sms-legrand",
+    "nome": "SMS Legrand",
+    "unidades": [
+      {
+        "cidade": "Diadema",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.sms.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L353"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 38,
+    "slug": "continental",
+    "nome": "Continental",
+    "unidades": [
+      {
+        "cidade": "Guarulhos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.conti.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L356"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 107,
+    "slug": "ipec-eletronica",
+    "nome": "IPEC Eletrônica",
+    "unidades": [
+      {
+        "cidade": "Garça",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.ipec.ind.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L359"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 81,
+    "slug": "garen-automacao-de-portoes",
+    "nome": "Garen - Automação de Portões",
+    "unidades": [
+      {
+        "cidade": "Garça",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.garen.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L360"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 162,
+    "slug": "ppa-conforto-com-seguranca",
+    "nome": "PPA - Conforto com Segurança",
+    "unidades": [
+      {
+        "cidade": "Garça",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.ppa.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L361"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "cliptech",
+    "nome": "Cliptech",
+    "unidades": [
+      {
+        "cidade": "Itupeva",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://cliptech.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L367"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 203,
+    "slug": "tex-equipamentos-eletronicos",
+    "nome": "TEX Equipamentos ELetrônicos",
+    "unidades": [
+      {
+        "cidade": "Itupeva",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.tex.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L368"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 155,
+    "slug": "phi-innovations",
+    "nome": "Phi Innovations",
+    "unidades": [
+      {
+        "cidade": "Mogi Guaçu",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.phiinnovations.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L371"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 58,
+    "slug": "emc-logic",
+    "nome": "EMC Logic",
+    "unidades": [
+      {
+        "cidade": "Mogi Guaçu",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.emc-logic.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L372"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 226,
+    "slug": "zettalab",
+    "nome": "ZettaLab",
+    "unidades": [
+      {
+        "cidade": "Morungaba",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://zettalab.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L375"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 131,
+    "slug": "metroval",
+    "nome": "Metroval",
+    "unidades": [
+      {
+        "cidade": "Nova Odessa",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://metroval.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L378"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 1,
+    "slug": "abc-drives",
+    "nome": "ABC Drives",
+    "unidades": [
+      {
+        "cidade": "Osasco",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.abcdrives.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L381"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 178,
+    "slug": "sem-parar",
+    "nome": "Sem Parar",
+    "unidades": [
+      {
+        "cidade": "Osasco",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.semparar.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L382"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 111,
+    "slug": "jacto",
+    "nome": "Jacto",
+    "unidades": [
+      {
+        "cidade": "Pompéia",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.jacto.com",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L385"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "balmak",
+    "nome": "Balmak",
+    "unidades": [
+      {
+        "cidade": "Santa Bárbara d'Oeste",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://balmak.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L388"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 43,
+    "slug": "dgm-eletronica",
+    "nome": "DGM Eletrônica",
+    "unidades": [
+      {
+        "cidade": "Santo André",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.dgmeletronica.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L392"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "comau-do-brasil",
+    "nome": "Comau do Brasil",
+    "unidades": [
+      {
+        "cidade": "Santo André",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.comau.com/pt",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L393"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "artebtech",
+    "nome": "Artebtech",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.arteb.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L397"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "ascael",
+    "nome": "Ascael",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.ascael.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L398"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 53,
+    "slug": "edag-do-brasil",
+    "nome": "EDAG do Brasil",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.edag.com.br/br/edag-do-brasil.html",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L399"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 82,
+    "slug": "gemalto",
+    "nome": "Gemalto",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.gemalto.com/brasil",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L400"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 117,
+    "slug": "kostal",
+    "nome": "KOSTAL",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://kostalbrasil.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L401"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 168,
+    "slug": "quantum-group",
+    "nome": "Quantum Group",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.quantumgroup.com.br/institucional.php",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L402"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 205,
+    "slug": "toledo-do-brasil",
+    "nome": "Toledo do Brasil",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.toledobrasil.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L403"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 215,
+    "slug": "tury-do-brasil",
+    "nome": "Tury do Brasil",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.tury.com.br/site/index.php",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L404"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 140,
+    "slug": "netvoice",
+    "nome": "NetVoice",
+    "unidades": [
+      {
+        "cidade": "São Caetano do Sul",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.netvoice.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L407"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "b2open-systems",
+    "nome": "B2Open Systems",
+    "unidades": [
+      {
+        "cidade": "São Carlos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.b2open.com",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L411"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "cerebra",
+    "nome": "Cerebra",
+    "unidades": [
+      {
+        "cidade": "São Carlos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://cerebrasc.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L412"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 39,
+    "slug": "delta-life-aredes-equipamentos",
+    "nome": "Delta Life (Aredes Equipamentos)",
+    "unidades": [
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.deltalife.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L416"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 57,
+    "slug": "embraer",
+    "nome": "Embraer",
+    "unidades": [
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://embraer.com/br/pt",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L417"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 95,
+    "slug": "iacit-solucoes-tecnologicas",
+    "nome": "IACIT Soluções Tecnológicas",
+    "unidades": [
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.iacit.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L418"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 145,
+    "slug": "omega-7-systems",
+    "nome": "Omega 7 Systems",
+    "unidades": [
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.omega7systems.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L419"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "alphacine",
+    "nome": "ALPHACINE",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://alphacine.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L423"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "alfa-instrumentos",
+    "nome": "Alfa Instrumentos",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.alfainstrumentos.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L424"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "angoera-sistemas-eletronicos-ltda",
+    "nome": "Angoera Sistemas Eletrônicos Ltda.",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://angoera.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L426"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "arrow-brasil",
+    "nome": "Arrow Brasil",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.arrow.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L428"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "avnet",
+    "nome": "Avnet",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.avnet.com/wps/portal/us",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L429"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "assisfit",
+    "nome": "Assisfit",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L430"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "localizar o site institucional"
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "blockbit-teccnologia-ltda",
+    "nome": "Blockbit Teccnologia Ltda.",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.blockbit.com/pt/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L431"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "cm-comandos-lineares",
+    "nome": "CM Comandos Lineares",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.cmcomandos.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L432"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 35,
+    "slug": "comm-solutions",
+    "nome": "Comm Solutions",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.commsl.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L433"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 36,
+    "slug": "condor-instruments",
+    "nome": "Condor Instruments",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.condorinst.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L434"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 40,
+    "slug": "desh-tecnologia",
+    "nome": "Desh Tecnologia",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.deshtec.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L435"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 47,
+    "slug": "dimep",
+    "nome": "DIMEP",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.dimep.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L436"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 44,
+    "slug": "diebold-nixdorf",
+    "nome": "Diebold Nixdorf",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.dieboldnixdorf.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L437"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 45,
+    "slug": "digicrom-analitica-ltda",
+    "nome": "Digicrom Analítica Ltda.",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.digimed.ind.br/br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L438"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 46,
+    "slug": "digimat",
+    "nome": "Digimat",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://digimat.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L439"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 51,
+    "slug": "easytech-tecnologia",
+    "nome": "Easytech Tecnologia",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.easytech.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L440"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "embedded-labworks",
+    "nome": "Embedded Labworks",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.e-labworks.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L441"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 60,
+    "slug": "enablers",
+    "nome": "Enablers",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://enablers.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L442"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 69,
+    "slug": "expertise-solution",
+    "nome": "Expertise Solution",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.expertisesolution.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L443"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 71,
+    "slug": "externa",
+    "nome": "Externa",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.grupoexterna.es/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L444"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 68,
+    "slug": "excel-produtos-eletronicos-ltda",
+    "nome": "Excel Produtos Eletrônicos LTDA",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://excelbr.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L445"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 73,
+    "slug": "fip",
+    "nome": "FIP",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.fip.com.br/2011/index.asp",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L446"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 76,
+    "slug": "flexmedia",
+    "nome": "Flexmedia",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.flexmedia.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L447"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 80,
+    "slug": "future-electronics",
+    "nome": "Future Electronics",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.futureelectronics.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L448"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 83,
+    "slug": "gertec",
+    "nome": "Gertec",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.gertec.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L449"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 87,
+    "slug": "gw",
+    "nome": "GW",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L450"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada",
+      "localizar o site institucional"
+    ]
+  },
+  {
+    "id": 84,
+    "slug": "globant",
+    "nome": "Globant",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.globant.com/#home",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L451"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 100,
+    "slug": "indebras",
+    "nome": "Indebrás",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.indebras.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L452"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 101,
+    "slug": "infolev",
+    "nome": "Infolev",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.infolev.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L453"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 108,
+    "slug": "itech",
+    "nome": "Itech",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://grupoitech.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L454"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 110,
+    "slug": "j-g-moriya",
+    "nome": "J.G MORIYA",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://jgmoriya.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L455"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 113,
+    "slug": "jofen",
+    "nome": "Jofen",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://jofen.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L456"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 114,
+    "slug": "kantar",
+    "nome": "Kantar",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://br.kantar.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L457"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 115,
+    "slug": "karimex-componentes-eletronicos-ltda",
+    "nome": "Karimex Componentes Eletrônicos Ltda.",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.karimex.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L458"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 119,
+    "slug": "ktk",
+    "nome": "KTK",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.ktk.ind.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L459"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 126,
+    "slug": "magnamed",
+    "nome": "Magnamed",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.inovacoesmagnamed.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L460"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 129,
+    "slug": "mediamonks",
+    "nome": "MediaMonks",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.mediamonks.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L461"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 138,
+    "slug": "ncr",
+    "nome": "NCR",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.ncr.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L463"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 147,
+    "slug": "onboard-mobility-brasil-ltda",
+    "nome": "OnBoard Mobility Brasil LTDA",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.onboardmobility.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L464"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 152,
+    "slug": "pasquali-solution",
+    "nome": "Pasquali Solution",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.pasqualisolution.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L465"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 154,
+    "slug": "pextron-controles-eletronicos",
+    "nome": "Pextron Controles Eletrônicos",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.pextron.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L466"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 164,
+    "slug": "prodata-mobility-brasil",
+    "nome": "Prodata Mobility Brasil",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.prodatamobility.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L467"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 166,
+    "slug": "prolife-equipamentos-medicos-ltda",
+    "nome": "ProLife Equipamentos Médicos Ltda",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.prolife.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L468"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 167,
+    "slug": "qualcomm",
+    "nome": "Qualcomm",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.qualcomm.com/company/locations/brazil",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L469"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 170,
+    "slug": "renesas",
+    "nome": "Renesas",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.renesas.com/br/en/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L470"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 184,
+    "slug": "sierra-wireless",
+    "nome": "Sierra Wireless",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.sierrawireless.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L471"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 181,
+    "slug": "setis-automacao-e-sistemas-ltda",
+    "nome": "SETIS AUTOMAÇÃO E SISTEMAS LTDA",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://setis.com.br/homepage/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L472"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 197,
+    "slug": "tecban",
+    "nome": "TecBan",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://tecban.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L473"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 189,
+    "slug": "st-microeletronics",
+    "nome": "ST Microeletronics",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.st.com/content/st_com/en.html",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L474"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 196,
+    "slug": "tct-brasil",
+    "nome": "TCT Brasil",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://www.tctbrasil.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L475"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 198,
+    "slug": "technicolor",
+    "nome": "Technicolor",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.technicolor.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L476"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 200,
+    "slug": "telematica-sistemas-inteligentes",
+    "nome": "Telemática Sistemas Inteligentes",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.telematica.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L477"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 210,
+    "slug": "trendx",
+    "nome": "Trendx",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://trendxbrasil.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L478"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 211,
+    "slug": "trilobit",
+    "nome": "Trilobit",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "http://br.trilobit.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L479"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 217,
+    "slug": "unicoba-energia-s-a",
+    "nome": "Unicoba Energia S.A.",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://unicoba.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L480"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 220,
+    "slug": "vagon",
+    "nome": "Vagon",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://vagon.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L481"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 75,
+    "slug": "flash-engenharia",
+    "nome": "Flash Engenharia",
+    "unidades": [
+      {
+        "cidade": "Sorocaba",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.flashengenharia.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L484"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 191,
+    "slug": "stattus-4",
+    "nome": "Stattus 4",
+    "unidades": [
+      {
+        "cidade": "Sorocaba",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://stattus4.com/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L485"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 122,
+    "slug": "lg",
+    "nome": "LG",
+    "unidades": [
+      {
+        "cidade": "Taubaté",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.lg.com/br",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L489"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 55,
+    "slug": "elsys",
+    "nome": "Elsys",
+    "unidades": [
+      {
+        "cidade": "Valinhos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.elsys.com.br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L493"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 207,
+    "slug": "toradex-brasil",
+    "nome": "Toradex Brasil",
+    "unidades": [
+      {
+        "cidade": "Valinhos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.toradex.com/pt-br/",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L494"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
+  },
+  {
+    "id": 142,
+    "slug": "nidec-ex-omron-automotive",
+    "nome": "Nidec (ex-Omron Automotive)",
+    "unidades": [
+      {
+        "cidade": "Vinhedo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": null,
+    "setores": [],
+    "resumo": null,
+    "tecnologias": [],
+    "fontes": [
+      "https://www.nidec.com/en/nidec-mobility/corporate/network/factory/nidec-mobility-brazil",
+      "https://github.com/guia-de-sistemas-embarcados/lista-de-empresas/blob/ac7a151d2c0a3fd9494a25e56a36e15c087c3c83/README.md#L497"
+    ],
+    "revisado_em": "2026-12-16",
+    "pendencias": [
+      "atuação",
+      "setores",
+      "resumo",
+      "tecnologias",
+      "confirmar desenvolvimento de embarcados na unidade indicada"
+    ]
   }
 ]

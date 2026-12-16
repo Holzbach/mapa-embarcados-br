@@ -38,12 +38,21 @@ def texto(valor):
 
 
 def validar(ficha):
-    conferir(isinstance(ficha, dict) and set(ficha) == CAMPOS, "campos ausentes ou desconhecidos")
+    conferir(isinstance(ficha, dict) and set(ficha) - {"pendencias"} == CAMPOS, "campos ausentes ou desconhecidos")
     conferir(texto(ficha["id"]) and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", ficha["id"]),
              "id inválido (exemplo: ie-tecnologia)")
-    for campo in ("nome", "resumo", "atuacao", "revisado_em"):
+    pendencias = ficha.get("pendencias", [])
+    conferir(isinstance(pendencias, list) and all(map(texto, pendencias)), "revise as pendências")
+    for campo in ("nome", "revisado_em"):
         conferir(texto(ficha[campo]), f"revise {campo}")
-    conferir(ficha["atuacao"] in TIPOS, "tipo de atuação inválido")
+    if ficha["atuacao"] is None:
+        conferir("atuação" in pendencias, "sinalize a atuação pendente")
+    else:
+        conferir(texto(ficha["atuacao"]) and ficha["atuacao"] in TIPOS, "tipo de atuação inválido")
+    if ficha["resumo"] is None:
+        conferir("resumo" in pendencias, "sinalize o resumo pendente")
+    else:
+        conferir(texto(ficha["resumo"]), "revise resumo")
     data = date.fromisoformat(ficha["revisado_em"])
     conferir(data.isoformat() == ficha["revisado_em"] and data <= date.today(), "revise a data")
     unidades = ficha["unidades"]
@@ -94,19 +103,27 @@ def atributo(valor):
     return escape(json.dumps(valor, ensure_ascii=False), quote=True)
 
 
+def aviso_revisao(ficha):
+    pendencias = ficha.get("pendencias", [])
+    return "Verificar manualmente: " + "; ".join(pendencias) + "." if pendencias else ""
+
+
 def cartao(f):
     setores = f["setores"]
+    tipo = escape(f["atuacao"] or "A verificar")
+    aviso = aviso_revisao(f)
+    nota = f'<p class="pendencia">{escape(aviso)}</p>\n  ' if aviso else ""
     tags = "".join(f"<li>{escape(tag)}</li>" for tag in f["tecnologias"])
     links = " · ".join(f'<a href="{escape(url)}">Fonte {i}</a>' for i, url in enumerate(f["fontes"], 1))
     data = date.fromisoformat(f["revisado_em"]).strftime("%d/%m/%Y")
-    return f"""<article id="{f['id']}" data-ufs="{atributo([u['uf'] for u in f['unidades']])}" data-setores="{atributo(setores)}" data-tipo="{escape(f['atuacao'])}">
+    return f"""<article id="{f['id']}" data-ufs="{atributo([u['uf'] for u in f['unidades']])}" data-setores="{atributo(setores)}" data-tipo="{tipo}">
   <p class="local">{escape(" · ".join(locais(f)))}</p>
   <h3>{escape(f['nome'])}</h3>
-  <p class="tipo">{escape(f['atuacao'])}</p>
-  <p>{escape(f['resumo'])}</p>
+  <p class="tipo">{tipo}</p>
+  <p>{escape(f['resumo'] or "")}</p>
   <p class="setor">{escape(" · ".join(setores))}</p>
   <ul class="tags">{tags}</ul>
-  <footer>{links}<span>Revisão em {data}</span></footer>
+  {nota}<footer>{links}<span>Fontes conferidas em {data}</span></footer>
 </article>"""
 
 
@@ -127,16 +144,20 @@ def catalogo_por_estado(registros):
             for uf in estados
         ) or "Aguardando a primeira ficha."
 
-    linhas = ["# Empresas por estado", "", "Escolha o estado da equipe de desenvolvimento. Clique no nome de uma empresa para abrir a fonte técnica.", "",
+    linhas = ["# Empresas por estado", "", "Escolha uma UF para consultar as organizações listadas. O nome abre a primeira referência disponível. Nas fichas importadas, confira as pendências antes de usar a localização ou a atividade como referência técnica.", "",
               indice(""), ""]
     for uf in estados:
         linhas.extend([f'<a name="uf-{uf.lower()}"></a>', "", f"## {UFS[uf]} ({uf})", "",
                        "<table>", "<tr><th>Empresa</th><th>Cidade</th><th>Atuação</th><th>O que desenvolve</th></tr>"])
         for ficha, cidades in por_uf[uf]:
             fonte = escape(ficha["fontes"][0])
+            aviso = escape(aviso_revisao(ficha))
+            descricao = escape(ficha["resumo"] or "")
+            if aviso:
+                descricao += ("<br>" if descricao else "") + f"<em>{aviso}</em>"
             linhas.append(f'<tr><td><a href="{fonte}">{escape(ficha["nome"])}</a></td>'
-                          f'<td>{escape(", ".join(cidades))}</td><td>{escape(ficha["atuacao"])}</td>'
-                          f'<td>{escape(ficha["resumo"])}</td></tr>')
+                          f'<td>{escape(", ".join(cidades))}</td><td>{escape(ficha["atuacao"] or "A verificar")}</td>'
+                          f'<td>{descricao}</td></tr>')
         linhas.extend(["</table>", "", "[↑ Escolher outro estado](#empresas-por-estado)", ""])
     return indice("CATALOGO.md"), "\n".join(linhas)
 

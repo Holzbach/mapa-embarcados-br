@@ -34,7 +34,8 @@ function filter() {
       term.length <= 3 ? word === term : word.startsWith(term)));
     const visible = found && (!uf || entry.ufs.includes(uf)) &&
       (!sector || entry.setores.includes(sector)) &&
-      (!type || type === entry.tipo || entry.tipo === "Ambos");
+      (!type || type === entry.tipo || (entry.tipo === "Ambos" &&
+        ["Produto próprio", "Projetos para terceiros"].includes(type)));
     entry.card.hidden = !visible;
     if (visible) count++;
   }

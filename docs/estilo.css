@@ -25,3 +25,5 @@ footer{margin-top:auto;border-top:1px solid var(--linha);padding-top:.7rem;color
 [hidden]{display:none!important}
 @media(max-width:800px){form{grid-template-columns:1fr 1fr}.busca{grid-column:1/-1}}
 @media(max-width:480px){.barra{gap:.45rem}nav{gap:.8rem}form{grid-template-columns:1fr}h1{font-size:2.65rem}}
+
+.pendencia{padding:.55rem .7rem;border-left:3px solid #b48232;background:#fff6df;color:#5b400e;font-size:.84rem}
