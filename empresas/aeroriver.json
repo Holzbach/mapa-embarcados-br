@@ -1,0 +1,24 @@
+{
+  "nome": "Aeroriver",
+  "unidades": [
+    {
+      "cidade": "Manaus",
+      "uf": "AM"
+    }
+  ],
+  "atuacao": "Produto próprio",
+  "setores": [
+    "Transportes"
+  ],
+  "resumo": "Integra hardware, sensores, atuadores e firmware a um veículo de efeito solo desenvolvido para a região amazônica.",
+  "tecnologias": [
+    "Firmware",
+    "C/C++",
+    "Sensores",
+    "Atuadores"
+  ],
+  "fontes": [
+    "https://aeroriverbarcovoador.vagas.solides.com.br/vaga/903374"
+  ],
+  "revisado_em": "2026-12-16"
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa de Sistemas Embarcados do Brasil</title>
+  <meta name="description" content="Encontre equipes de hardware, firmware e software embarcado que desenvolvem produtos no Brasil.">
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="catalogo.js"></script>
+</head>
+<body>
+<header class="topo"><div class="limite barra"><a class="marca" href="#inicio"><span aria-hidden="true">▦</span> Embarcados BR</a><nav aria-label="Contribuições"><a data-form="indicar" href="#contribuir">Indicar empresa</a><a data-form="corrigir" href="#contribuir">Corrigir cadastro</a></nav></div></header>
+<main class="limite" id="inicio">
+  <h1>Mapa de sistemas<br><em>embarcados</em> do Brasil</h1>
+  <p class="intro">Encontre equipes que desenvolvem hardware, firmware e software embarcado no país.</p>
+  <form id="filtros" hidden role="search">
+    <label class="busca">Busca<input type="search" id="busca" placeholder="Empresa, cidade ou tecnologia" autocomplete="off"></label>
+    <label>Estado<select id="uf"><option value="">Todos os estados</option></select></label>
+    <label>Setor<select id="setor"><option value="">Todos os setores</option></select></label>
+    <label>Atuação<select id="tipo"><option value="">Todas as atuações</option></select></label>
+    <button type="reset">Limpar</button>
+  </form>
+  <section aria-labelledby="resultado"><h2 id="resultado" aria-live="polite">Empresas cadastradas</h2>
+  <div id="lista"><!-- fichas --></div>
+  <p id="vazio" hidden>Nenhuma empresa encontrada. Remova um filtro ou tente outro termo.</p></section>
+  <section id="contribuir"><h2>Conhece outra equipe?</h2><p>No repositório do projeto, abra <strong>Issues → New issue</strong> e escolha <strong>Indicar empresa</strong> ou <strong>Corrigir cadastro</strong>. Inclua uma fonte pública que descreva o trabalho da equipe.</p></section>
+</main>
+</body></html>

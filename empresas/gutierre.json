@@ -1,0 +1,21 @@
+{
+  "nome": "Gutierre Tecnologia",
+  "unidades": [
+    {
+      "cidade": "Curitiba",
+      "uf": "PR"
+    }
+  ],
+  "atuacao": "Projetos para terceiros",
+  "setores": [],
+  "resumo": "Desenvolve firmware e configura sistemas Linux para o hardware de produtos de clientes.",
+  "tecnologias": [
+    "Firmware",
+    "Linux embarcado",
+    "Microcontroladores"
+  ],
+  "fontes": [
+    "https://gutierre.com.br/"
+  ],
+  "revisado_em": "2026-12-16"
+}

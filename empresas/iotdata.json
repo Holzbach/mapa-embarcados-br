@@ -1,0 +1,25 @@
+{
+  "nome": "IoTData",
+  "unidades": [
+    {
+      "cidade": "Belo Horizonte",
+      "uf": "MG"
+    }
+  ],
+  "atuacao": "Produto próprio",
+  "setores": [
+    "Indústria",
+    "Agro"
+  ],
+  "resumo": "Projeta a eletrônica e o firmware de equipamentos de telemetria para monitoramento em campo.",
+  "tecnologias": [
+    "Hardware",
+    "Firmware",
+    "Telemetria",
+    "Sensores"
+  ],
+  "fontes": [
+    "https://iotdata.com.br/"
+  ],
+  "revisado_em": "2026-12-16"
+}

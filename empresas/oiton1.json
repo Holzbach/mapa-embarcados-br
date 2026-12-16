@@ -1,0 +1,24 @@
+{
+  "nome": "OitoN1",
+  "unidades": [
+    {
+      "cidade": "Florianópolis",
+      "uf": "SC"
+    }
+  ],
+  "atuacao": "Projetos para terceiros",
+  "setores": [],
+  "resumo": "Desenvolve eletrônica e firmware sob encomenda, da prototipagem à produção.",
+  "tecnologias": [
+    "Hardware",
+    "Firmware",
+    "C/C++",
+    "Linux embarcado",
+    "Android",
+    "RTOS"
+  ],
+  "fontes": [
+    "https://www.8n1.com.br/"
+  ],
+  "revisado_em": "2026-12-16"
+}

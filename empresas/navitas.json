@@ -1,0 +1,22 @@
+{
+  "nome": "Navitas Tecnologia",
+  "unidades": [
+    {
+      "cidade": "Joinville",
+      "uf": "SC"
+    }
+  ],
+  "atuacao": "Projetos para terceiros",
+  "setores": [],
+  "resumo": "Projeta esquemáticos e placas e desenvolve o firmware até a entrega do protótipo funcional.",
+  "tecnologias": [
+    "Hardware",
+    "Firmware",
+    "PCB",
+    "Prototipagem"
+  ],
+  "fontes": [
+    "https://navitas.ind.br/servicos/"
+  ],
+  "revisado_em": "2026-12-16"
+}

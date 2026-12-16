@@ -1,0 +1,28 @@
+{
+  "nome": "ECK Engenharia Eletrônica",
+  "unidades": [
+    {
+      "cidade": "São Paulo",
+      "uf": "SP"
+    }
+  ],
+  "atuacao": "Projetos para terceiros",
+  "setores": [
+    "Indústria",
+    "Instrumentação"
+  ],
+  "resumo": "Desenvolve placas e firmware sob demanda para equipamentos de medição e produtos conectados.",
+  "tecnologias": [
+    "Hardware",
+    "Firmware",
+    "STM32",
+    "PIC",
+    "ESP32",
+    "LoRaWAN",
+    "BLE"
+  ],
+  "fontes": [
+    "https://br.linkedin.com/company/eckprojetos"
+  ],
+  "revisado_em": "2026-12-16"
+}

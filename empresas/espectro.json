@@ -1,0 +1,26 @@
+{
+  "nome": "ESPECTRO",
+  "unidades": [
+    {
+      "cidade": "Campinas",
+      "uf": "SP"
+    }
+  ],
+  "atuacao": "Projetos para terceiros",
+  "setores": [
+    "Telecomunicações",
+    "Indústria"
+  ],
+  "resumo": "Projeta placas e desenvolve firmware para microcontroladores e lógica programável em aplicações de automação e telecomunicações.",
+  "tecnologias": [
+    "Firmware",
+    "PCB",
+    "VHDL",
+    "Verilog",
+    "Microcontroladores"
+  ],
+  "fontes": [
+    "https://www.gov.br/aeb/pt-br/centrais-de-conteudo/publicacoes/catalogo-da-industria-espacial-brasileira/catalogo-de-fornecedores-do-centro-espacial-de-alcantara/2-edicao-catalogo-da-industria-espacial-brasileira.pdf/@@download/file#page=68"
+  ],
+  "revisado_em": "2026-12-16"
+}
