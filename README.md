@@ -1,48 +1,36 @@
 # Mapa de Sistemas Embarcados do Brasil
 
-Diretório colaborativo das equipes que desenvolvem hardware, firmware ou software embarcado no Brasil. Consulte onde a equipe atua, o que ela desenvolve e se trabalha com produtos próprios ou projetos para terceiros. Cada ficha inclui as fontes públicas consultadas.
+Conheça as equipes que desenvolvem hardware, firmware e software embarcado no Brasil. Escolha um estado para ver em quais cidades elas estão, o que desenvolvem e quais aceitam projetos para terceiros.
 
-**Indique uma empresa ou corrija um cadastro** pela aba **Issues → New issue**. Os dois formulários podem ser preenchidos pelo navegador. Também aceitamos alterações por pull request. [Guia de contribuição](CONTRIBUTING.md)
-
-## Empresas
-
-A tabela é gerada a partir das fichas em [empresas/](empresas/). Clique no nome para consultar tecnologias, setores, fontes e data da revisão. Na versão web, os filtros de estado, setor e atuação podem ser combinados com a busca por nome, cidade ou tecnologia.
+**[Explorar o catálogo por estado →](CATALOGO.md)**
 
 <!-- catalogo:inicio -->
 
-<table>
-<tr><th>Empresa</th><th>Unidade</th><th>Atuação</th><th>O que desenvolve</th></tr>
-<tr><td><a href="empresas/aeroriver.json">Aeroriver</a></td><td>Manaus/AM</td><td>Produto próprio</td><td>Integra hardware, sensores, atuadores e firmware a um veículo de efeito solo desenvolvido para a região amazônica.</td></tr>
-<tr><td><a href="empresas/arctronic.json">ArcTronic</a></td><td>Porto Alegre/RS</td><td>Projetos para terceiros</td><td>Desenvolve eletrônica microcontrolada, firmware, protótipos e jigas de teste conforme a especificação do cliente.</td></tr>
-<tr><td><a href="empresas/confluenti.json">Confluenti</a></td><td>Fortaleza/CE</td><td>Projetos para terceiros</td><td>Atua em projetos de eletrônica e firmware, com experiência em equipamentos para fiscalização de trânsito e medição de velocidade.</td></tr>
-<tr><td><a href="empresas/developnow.json">DevelopNow</a></td><td>São Carlos/SP</td><td>Projetos para terceiros</td><td>Desenvolve hardware e firmware sob encomenda, incluindo equipamentos de laboratório para pesquisa em eletrônica impressa.</td></tr>
-<tr><td><a href="empresas/eck.json">ECK Engenharia Eletrônica</a></td><td>São Paulo/SP</td><td>Projetos para terceiros</td><td>Desenvolve placas e firmware sob demanda para equipamentos de medição e produtos conectados.</td></tr>
-<tr><td><a href="empresas/engflex.json">Engflex</a></td><td>Cachoeirinha/RS</td><td>Projetos para terceiros</td><td>Oferece desenvolvimento de hardware e firmware para projetos de clientes.</td></tr>
-<tr><td><a href="empresas/espectro.json">ESPECTRO</a></td><td>Campinas/SP</td><td>Projetos para terceiros</td><td>Projeta placas e desenvolve firmware para microcontroladores e lógica programável em aplicações de automação e telecomunicações.</td></tr>
-<tr><td><a href="empresas/frt.json">FRT Tecnologia</a></td><td>Jaboatão dos Guararapes/PE</td><td>Produto próprio</td><td>Desenvolve painéis eletrônicos e equipamentos de controle e segurança operacional para veículos.</td></tr>
-<tr><td><a href="empresas/gutierre.json">Gutierre Tecnologia</a></td><td>Curitiba/PR</td><td>Projetos para terceiros</td><td>Desenvolve firmware e configura sistemas Linux para o hardware de produtos de clientes.</td></tr>
-<tr><td><a href="empresas/ie-tecnologia.json">IE Tecnologia</a></td><td>Itajubá/MG</td><td>Produto próprio</td><td>Desenvolve medidores conectados para energia, água e temperatura, incluindo o firmware dos equipamentos.</td></tr>
-<tr><td><a href="empresas/iotdata.json">IoTData</a></td><td>Belo Horizonte/MG</td><td>Produto próprio</td><td>Projeta a eletrônica e o firmware de equipamentos de telemetria para monitoramento em campo.</td></tr>
-<tr><td><a href="empresas/navitas.json">Navitas Tecnologia</a></td><td>Joinville/SC</td><td>Projetos para terceiros</td><td>Projeta esquemáticos e placas e desenvolve o firmware até a entrega do protótipo funcional.</td></tr>
-<tr><td><a href="empresas/novus.json">NOVUS</a></td><td>Canoas/RS</td><td>Produto próprio</td><td>Desenvolve controladores de processo e temperatura, registradores de dados e transmissores industriais.</td></tr>
-<tr><td><a href="empresas/oiton1.json">OitoN1</a></td><td>Florianópolis/SC</td><td>Projetos para terceiros</td><td>Desenvolve eletrônica e firmware sob encomenda, da prototipagem à produção.</td></tr>
-<tr><td><a href="empresas/pleiades.json">Pleiades</a></td><td>Campinas/SP</td><td>Projetos para terceiros</td><td>Projeta placas e desenvolve BSPs, drivers e firmware para equipamentos conectados.</td></tr>
-</table>
+[Amazonas (12)](CATALOGO.md#uf-am) · [Ceará (2)](CATALOGO.md#uf-ce) · [Distrito Federal (1)](CATALOGO.md#uf-df) · [Minas Gerais (47)](CATALOGO.md#uf-mg) · [Paraná (13)](CATALOGO.md#uf-pr) · [Pernambuco (3)](CATALOGO.md#uf-pe) · [Rio de Janeiro (2)](CATALOGO.md#uf-rj) · [Rio Grande do Norte (1)](CATALOGO.md#uf-rn) · [Rio Grande do Sul (6)](CATALOGO.md#uf-rs) · [Rondônia (1)](CATALOGO.md#uf-ro) · [Santa Catarina (7)](CATALOGO.md#uf-sc) · [São Paulo (114)](CATALOGO.md#uf-sp)
 
 <!-- catalogo:fim -->
+
+A data de conferência indica quando a fonte foi consultada. As fichas importadas do Guia de Sistemas Embarcados mostram quais informações precisam de verificação manual.
+
+## Como contribuir
+
+Conhece uma empresa da sua região? Use **Issues → New issue → Indicar empresa**. Para atualizar uma ficha, escolha **Corrigir cadastro**. [Guia de contribuição](CONTRIBUTING.md)
+
+<details>
+<summary>Usar o catálogo localmente e publicar no GitHub Pages</summary>
 
 ## Usar o catálogo localmente
 
 Abra `docs/index.html` no navegador, inclusive sem conexão. Experimente buscar `CAN` ou combinar `SC`, `Projetos para terceiros` e `Linux`.
 
-Após adicionar ou editar uma ficha, execute na raiz do repositório, com Python 3.9 ou superior:
+Todos os cadastros ficam em [empresas.json](empresas.json). Depois de editar a base, gere e confira as páginas antes do commit. Na raiz do repositório, use Python 3.9 ou superior.
 
 ```sh
 python3 scripts/gerar.py
 python3 scripts/gerar.py --check
 ```
 
-O primeiro comando atualiza a tabela acima e a página em `docs/`. O segundo verifica se as fichas são válidas e se as duas saídas estão em dia. Inclua os arquivos gerados no mesmo commit. O GitHub Actions repete a verificação em cada push e pull request.
+O primeiro comando atualiza o índice acima, o catálogo por estado e a página em `docs/`. O segundo verifica se as fichas são válidas e se os arquivos gerados estão em dia. Inclua os arquivos gerados no mesmo commit. O GitHub Actions repete a verificação em cada push e pull request.
 
 ## Publicar no GitHub Pages
 
@@ -52,6 +40,8 @@ O primeiro comando atualiza a tabela acima e a página em `docs/`. O segundo ver
 4. Quando o GitHub exibir o link do site, adicione-o ao campo **Website** em **About** no repositório.
 
 No domínio padrão do Pages, os links de contribuição no site identificam o repositório pelo endereço publicado. Em cópias locais e domínios personalizados, exibem as instruções para contribuir pela aba Issues. [Documentação do GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+</details>
 
 ## Referências da comunidade
 

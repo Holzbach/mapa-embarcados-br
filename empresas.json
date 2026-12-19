@@ -1,0 +1,5163 @@
+[
+  {
+    "id": 1,
+    "slug": "aeroriver",
+    "nome": "AeroRiver",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes"
+    ],
+    "resumo": "Integra hardware, sensores, atuadores e firmware a um veículo de efeito solo desenvolvido para a região amazônica.",
+    "tecnologias": [
+      "Firmware",
+      "Hardware",
+      "Sistemas Embarcados",
+      "Aeronáutica"
+    ],
+    "fontes": [
+      "https://www.aeroriver.com.br/",
+      "https://www.linkedin.com/company/aeroriver/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 2,
+    "slug": "arctronic",
+    "nome": "ArcTronic",
+    "unidades": [
+      {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House"
+    ],
+    "resumo": "Desenvolve eletrônica microcontrolada, firmware, protótipos e jigas de teste conforme a especificação do cliente.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "Microcontroladores",
+      "PCB"
+    ],
+    "fontes": [
+      "https://www.arctronic.com.br/about"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 3,
+    "slug": "confluenti",
+    "nome": "Confluenti",
+    "unidades": [
+      {
+        "cidade": "Fortaleza",
+        "uf": "CE"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Transportes",
+      "Instrumentação"
+    ],
+    "resumo": "Projeta sistemas de fiscalização de trânsito e desenvolve o Confluenti Hybrid Detector para medir velocidades e detectar infrações.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "Metrologia"
+    ],
+    "fontes": [
+      "https://confluenti.com.br/",
+      "https://confluenti.com.br/produtos",
+      "https://www.linkedin.com/company/confluenti/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 4,
+    "slug": "eck",
+    "nome": "ECK Engenharia Eletrônica",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Indústria",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve placas e firmware sob demanda para equipamentos de medição e produtos conectados.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "STM32",
+      "PIC",
+      "ESP32",
+      "LoRaWAN",
+      "BLE"
+    ],
+    "fontes": [
+      "https://eck.eng.br/empresa/",
+      "https://www.linkedin.com/company/eckprojetos/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 5,
+    "slug": "espectro",
+    "nome": "ESPECTRO",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Telecomunicações",
+      "Indústria"
+    ],
+    "resumo": "Projeta placas e desenvolve firmware para microcontroladores e lógica programável em aplicações de automação e telecomunicações.",
+    "tecnologias": [
+      "Firmware",
+      "PCB",
+      "VHDL",
+      "Verilog",
+      "Microcontroladores"
+    ],
+    "fontes": [
+      "https://www.espectro-eng.com.br/sobre-nos/",
+      "https://www.linkedin.com/company/espectro-ltda-/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 6,
+    "slug": "frt",
+    "nome": "FRT Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Jaboatão dos Guararapes",
+        "uf": "PE"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Transportes"
+    ],
+    "resumo": "Desenvolve painéis eletrônicos e equipamentos de controle e segurança operacional para veículos.",
+    "tecnologias": [
+      "Painéis eletrônicos",
+      "Controle veicular"
+    ],
+    "fontes": [
+      "https://www.frt.com.br/sobre",
+      "https://www.linkedin.com/company/frt-tecnologia-eletr-nica/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 7,
+    "slug": "gutierre",
+    "nome": "Gutierre Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House"
+    ],
+    "resumo": "Desenvolve firmware e configura sistemas Linux para o hardware de produtos de clientes.",
+    "tecnologias": [
+      "Firmware",
+      "Linux embarcado",
+      "Microcontroladores"
+    ],
+    "fontes": [
+      "https://gutierre.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 8,
+    "slug": "ie-tecnologia",
+    "nome": "IE Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Itajubá",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve medidores conectados para energia, água e temperatura, incluindo o firmware dos equipamentos.",
+    "tecnologias": [
+      "Firmware",
+      "Wi-Fi",
+      "LoRaWAN",
+      "Medição de energia"
+    ],
+    "fontes": [
+      "https://ietecnologia.com.br/sobre",
+      "https://www.linkedin.com/company/ie-tecnologia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 9,
+    "slug": "iotdata",
+    "nome": "Data Frontier (IoTData)",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Instrumentação",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve sensores e gateways para telemetria e projeta sistemas embarcados e robôs sob encomenda.",
+    "tecnologias": [
+      "Firmware",
+      "LoRa",
+      "IoT",
+      "Telemetria"
+    ],
+    "fontes": [
+      "https://iotdata.com.br/sobre",
+      "https://iotdata.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 10,
+    "slug": "navitas",
+    "nome": "Navitas Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Joinville",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House"
+    ],
+    "resumo": "Projeta esquemáticos e placas e desenvolve o firmware até a entrega do protótipo funcional.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "PCB",
+      "Prototipagem"
+    ],
+    "fontes": [
+      "https://navitas.ind.br/servicos/",
+      "https://www.linkedin.com/company/navitas-tecnologia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 11,
+    "slug": "novus",
+    "nome": "NOVUS",
+    "unidades": [
+      {
+        "cidade": "Canoas",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve controladores de processo e temperatura, registradores de dados e transmissores industriais.",
+    "tecnologias": [
+      "Controle de processos",
+      "Registradores de dados",
+      "PID"
+    ],
+    "fontes": [
+      "https://novus.com.br/site/",
+      "https://www.linkedin.com/company/novusbr/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 12,
+    "slug": "oiton1",
+    "nome": "OitoN1",
+    "unidades": [
+      {
+        "cidade": "Florianópolis",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House"
+    ],
+    "resumo": "Desenvolve eletrônica e firmware sob encomenda, da prototipagem à produção.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "C/C++",
+      "Linux embarcado",
+      "Android",
+      "RTOS"
+    ],
+    "fontes": [
+      "https://www.8n1.com.br/",
+      "https://www.linkedin.com/company/oiton1/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 13,
+    "slug": "pleiades",
+    "nome": "Pleiades",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Telecomunicações",
+      "Indústria"
+    ],
+    "resumo": "Projeta placas e desenvolve BSPs, drivers e firmware para equipamentos conectados.",
+    "tecnologias": [
+      "PCB",
+      "Firmware",
+      "CAN",
+      "Zephyr",
+      "FreeRTOS",
+      "Linux embarcado",
+      "LoRaWAN"
+    ],
+    "fontes": [
+      "https://www.pleiades.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 14,
+    "slug": "aoc",
+    "nome": "TPV do Brasil (AOC)",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Eletrônica de consumo"
+    ],
+    "resumo": "Mantém um centro de desenvolvimento em Manaus e produz televisores e monitores da marca AOC.",
+    "tecnologias": [
+      "Monitores",
+      "TV digital"
+    ],
+    "fontes": [
+      "https://tpv-tech.com/en/profile.html",
+      "https://www.linkedin.com/company/tpv-tech/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 15,
+    "slug": "cits",
+    "nome": "CITS",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Indústria",
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve hardware e adapta sistemas operacionais embarcados a placas como Raspberry Pi, BeagleBoard e Arduino.",
+    "tecnologias": [
+      "Hardware",
+      "Software embarcado",
+      "Raspberry Pi",
+      "Arduino"
+    ],
+    "fontes": [
+      "https://www.cits.br/sistemas-embarcados/",
+      "https://www.cits.br/unidade/",
+      "https://www.linkedin.com/company/cits/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 16,
+    "slug": "fundacao-paulo-feitosa",
+    "nome": "FPFtech (Fundação Paulo Feitoza)",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Indústria",
+      "Saúde"
+    ],
+    "resumo": "Desenvolve projetos de pesquisa aplicada, de sistemas de automação industrial a dispositivos eletrônicos para clientes.",
+    "tecnologias": [
+      "Automação industrial",
+      "Hardware",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://fpftech.com/",
+      "https://www.linkedin.com/company/fpftech/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 17,
+    "slug": "iotech-automacao",
+    "nome": "iotech Automação",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Automação residencial",
+      "Indústria"
+    ],
+    "resumo": "Cria produtos conectados e executa projetos de automação e controle para residências e empresas.",
+    "tecnologias": [
+      "IoT",
+      "Automação",
+      "Monitoramento remoto"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/iotech-automacao/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 18,
+    "slug": "instituto-eldorado",
+    "nome": "Instituto ELDORADO",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      },
+      {
+        "cidade": "Porto Alegre",
+        "uf": "RS"
+      },
+      {
+        "cidade": "Brasília",
+        "uf": "DF"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve produtos eletrônicos sob encomenda, da concepção do hardware à integração com o software embarcado.",
+    "tecnologias": [
+      "Hardware",
+      "Firmware",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://www.eldorado.org.br/solucao-tecnologica/desenvolvimento-de-produtos-eletronicos/",
+      "https://www.linkedin.com/company/instituto-de-pesquisas-eldorado/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 19,
+    "slug": "itriad",
+    "nome": "Venturus (ex-iTriad em Manaus)",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Indústria",
+      "Telecomunicações"
+    ],
+    "resumo": "O instituto incorporou o iTriad em Manaus e desenvolve projetos de pesquisa aplicada em robótica, automação e software para dispositivos.",
+    "tecnologias": [
+      "Robótica",
+      "Automação industrial",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://www.venturus.org.br/venturus/sobre",
+      "https://www.venturus.org.br/insights/imprensa/venturus-anuncia-incorporacao-do-itriad-polo-de-desenvolvimento-digital-em-manaus-visando-expansao-para-a-regiao-norte-2"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 20,
+    "slug": "samsung",
+    "nome": "Samsung",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Eletrônica de consumo",
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve tecnologias para dispositivos móveis e eletroeletrônicos e fabrica smartphones e televisores no Brasil.",
+    "tecnologias": [
+      "Dispositivos móveis",
+      "TV digital",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://news.samsung.com/br/fast-facts",
+      "https://www.linkedin.com/company/samsungbrasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 21,
+    "slug": "sidia",
+    "nome": "Sidia Instituto de Ciência e Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "Porto Velho",
+        "uf": "RO"
+      },
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Eletrônica de consumo",
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve software para smartphones e televisores inteligentes em projetos de pesquisa e desenvolvimento.",
+    "tecnologias": [
+      "Software embarcado",
+      "Dispositivos móveis",
+      "Smart TV"
+    ],
+    "fontes": [
+      "https://sidia.com/quem-somos/",
+      "https://www.linkedin.com/company/sidiaoficial/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 22,
+    "slug": "eletra-industria-e-comercio-de-medidores-eletricos",
+    "nome": "Eletra Energy",
+    "unidades": [
+      {
+        "cidade": "Eusébio",
+        "uf": "CE"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia",
+      "Saneamento"
+    ],
+    "resumo": "Fabrica medidores de energia e água e oferece sistemas de leitura remota para concessionárias.",
+    "tecnologias": [
+      "Medição inteligente",
+      "Telemetria",
+      "RS-485",
+      "NB-IoT"
+    ],
+    "fontes": [
+      "https://www.eletraenergy.com.br/",
+      "https://www.eletraenergy.com.br/produtos/zeus-8023/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 23,
+    "slug": "ewave-do-brasil",
+    "nome": "Ewave do Brasil",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      },
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Logística",
+      "Transportes"
+    ],
+    "resumo": "Integra sistemas de telemetria e rastreamento de cargas para diferentes modalidades de transporte.",
+    "tecnologias": [
+      "Telemetria",
+      "Rastreamento"
+    ],
+    "fontes": [
+      "https://ewave.com.br/inovacao/",
+      "https://ewave.com.br/institucional/ewave-do-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 24,
+    "slug": "bysat",
+    "nome": "BySat Automação e Controle",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Logística",
+      "Transportes"
+    ],
+    "resumo": "Oferece soluções de rastreamento de veículos e monitoramento de equipamentos e equipes em campo.",
+    "tecnologias": [
+      "Telemetria",
+      "Rastreamento"
+    ],
+    "fontes": [
+      "https://www.bysat.com.br/",
+      "https://www.linkedin.com/company/bysat---solucoes-em-gerenciamento-a-distancia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 25,
+    "slug": "devex-hexagon",
+    "nome": "Hexagon Mining (ex-Devex)",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Mineração"
+    ],
+    "resumo": "Desenvolve sistemas de despacho e gestão de frotas para equipamentos de mineração, incorporando a tecnologia da Devex.",
+    "tecnologias": [
+      "Despacho de frotas",
+      "Telemetria",
+      "Computadores de bordo"
+    ],
+    "fontes": [
+      "https://hexagon.com/pt/solutions/mine-fleet-management"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 26,
+    "slug": "engetron",
+    "nome": "Engetron",
+    "unidades": [
+      {
+        "cidade": "Contagem",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia"
+    ],
+    "resumo": "Projeta e fabrica nobreaks para manter equipamentos e instalações em operação durante falhas da rede elétrica.",
+    "tecnologias": [
+      "Nobreaks",
+      "Eletrônica de potência"
+    ],
+    "fontes": [
+      "https://www.engetron.com.br/sobre-a-engetron/",
+      "https://www.engetron.com.br/contato/",
+      "https://www.linkedin.com/company/engetron-energia-garantida/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 27,
+    "slug": "empresa1",
+    "nome": "Empresa 1 (Modaxo)",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes"
+    ],
+    "resumo": "Desenvolve validadores e o sistema SIGOM de bilhetagem eletrônica para o transporte coletivo.",
+    "tecnologias": [
+      "Bilhetagem eletrônica",
+      "Validadores",
+      "Cartões sem contato"
+    ],
+    "fontes": [
+      "https://www.empresa1.com.br/en/about-empresa-1/",
+      "https://www.linkedin.com/company/empresa-1/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 28,
+    "slug": "htp",
+    "nome": "HTP Solution (iTransport)",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes"
+    ],
+    "resumo": "Desenvolve os equipamentos e o software da plataforma iTransport para gerenciar frotas e passageiros no transporte fretado.",
+    "tecnologias": [
+      "Hardware",
+      "Controle de embarque",
+      "Gestão de frotas"
+    ],
+    "fontes": [
+      "https://itransport.com.br/sobre-nos/",
+      "https://www.linkedin.com/company/htp-solution-inform-tica-%26-sistemas-ltda-/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 29,
+    "slug": "logpyx",
+    "nome": "LogPyx",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Logística",
+      "Indústria"
+    ],
+    "resumo": "Automatiza o fluxo de veículos e o acompanhamento de operações em pátios logísticos com a plataforma Revolog.",
+    "tecnologias": [
+      "IoT",
+      "Localização em tempo real",
+      "Automação"
+    ],
+    "fontes": [
+      "https://logpyx.com/",
+      "https://www.linkedin.com/company/logpyx/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 30,
+    "slug": "maxtrack",
+    "nome": "Maxtrack",
+    "unidades": [
+      {
+        "cidade": "Nova Lima",
+        "uf": "MG"
+      },
+      {
+        "cidade": "Betim",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Logística"
+    ],
+    "resumo": "Desenvolve e fabrica rastreadores e dispositivos de telemetria para gestão de frotas e cargas.",
+    "tecnologias": [
+      "Rastreamento",
+      "LoRa",
+      "IoT",
+      "Telemetria"
+    ],
+    "fontes": [
+      "https://www.maxtrack.com.br/sobre-quem-somos/",
+      "https://www.linkedin.com/company/maxtrack/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 31,
+    "slug": "metrum",
+    "nome": "Metrum",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Energia",
+      "Instrumentação"
+    ],
+    "resumo": "Fornece equipamentos de medição e executa projetos de automação e gestão de energia elétrica.",
+    "tecnologias": [
+      "Medição de energia",
+      "Automação",
+      "Qualidade de energia"
+    ],
+    "fontes": [
+      "https://memt.com.br/quem-somos/",
+      "https://www.linkedin.com/company/metrumenergia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 32,
+    "slug": "mestria",
+    "nome": "Mestria Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Mineração",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve sistemas eletrônicos para automatizar operações e ampliar a segurança de máquinas na mineração e na indústria.",
+    "tecnologias": [
+      "Automação industrial",
+      "Sistemas embarcados"
+    ],
+    "fontes": [
+      "https://mestria.com.br/",
+      "https://www.linkedin.com/company/mestriatecnologia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 33,
+    "slug": "nansen",
+    "nome": "Nansen",
+    "unidades": [
+      {
+        "cidade": "Contagem",
+        "uf": "MG"
+      },
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia"
+    ],
+    "resumo": "Desenvolve medidores eletrônicos de energia e equipamentos para recarga de veículos elétricos.",
+    "tecnologias": [
+      "Medição inteligente",
+      "Recarga de veículos elétricos",
+      "Sensores"
+    ],
+    "fontes": [
+      "https://nansen.com.br/sobre-nos/",
+      "https://www.linkedin.com/company/nansenoficial/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 34,
+    "slug": "neocontrol",
+    "nome": "Somfy Brasil (Neocontrol)",
+    "unidades": [
+      {
+        "cidade": "Osasco",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automação residencial"
+    ],
+    "resumo": "A Somfy Brasil incorporou a Neocontrol e oferece motores e controles para automação de persianas, cortinas e acessos.",
+    "tecnologias": [
+      "Controle de motores",
+      "Automação",
+      "Controle remoto"
+    ],
+    "fontes": [
+      "https://www.somfy.com.br/",
+      "https://www.linkedin.com/company/somfy-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 35,
+    "slug": "polsec",
+    "nome": "Polsec",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Defesa"
+    ],
+    "resumo": "Desenvolve equipamentos para análise e controle de sinais de radiofrequência usados em operações de segurança.",
+    "tecnologias": [
+      "Radiofrequência",
+      "Processamento de sinais"
+    ],
+    "fontes": [
+      "https://polsec.com.br/",
+      "https://www.linkedin.com/company/polsec-lawenforcement-inc/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 36,
+    "slug": "sascar-contagem",
+    "nome": "Michelin Connected Fleet (Sascar e Seva)",
+    "unidades": [
+      {
+        "cidade": "Contagem",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Logística"
+    ],
+    "resumo": "A unidade de Contagem reúne a operação da antiga Seva e o desenvolvimento de equipamentos para rastrear veículos e monitorar frotas.",
+    "tecnologias": [
+      "Telemetria",
+      "Rastreamento",
+      "IoT",
+      "Eletrônica veicular"
+    ],
+    "fontes": [
+      "https://connectedfleet.michelin.com/pt-br/nossas-unidades/",
+      "https://sascar.com.br/por-que-a-sascar/",
+      "https://www.linkedin.com/company/sascar-tecnologia-e-seguran-a-automotiva-s-a/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 37,
+    "slug": "strider",
+    "nome": "Syngenta Digital (ex-Strider)",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Agronegócio"
+    ],
+    "resumo": "A equipe da antiga Strider integra dados de monitoramento de pragas, máquinas e lavouras às plataformas de agricultura digital da Syngenta.",
+    "tecnologias": [
+      "Agricultura de precisão",
+      "Telemetria",
+      "Monitoramento de lavouras"
+    ],
+    "fontes": [
+      "https://www.syngenta.com.br/syngenta-digital-lanca-centro-de-inteligencia-agronomica-para-conectar-dados-de-fazendas-e-apoiar",
+      "https://www.linkedin.com/company/syngenta-digital-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 38,
+    "slug": "tacom",
+    "nome": "Tacom",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes"
+    ],
+    "resumo": "Desenvolve equipamentos de bilhetagem e sistemas de gestão para o transporte coletivo.",
+    "tecnologias": [
+      "Bilhetagem eletrônica",
+      "Validadores"
+    ],
+    "fontes": [
+      "https://www.tacom.com.br/",
+      "https://www.linkedin.com/company/tacom-projetos/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 39,
+    "slug": "unidata-automacao",
+    "nome": "Abastek (Unidata Automação)",
+    "unidades": [
+      {
+        "cidade": "Belo Horizonte",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve equipamentos para identificar veículos por radiofrequência e automatizar o abastecimento de frotas.",
+    "tecnologias": [
+      "RFID",
+      "Automação",
+      "Controle de abastecimento"
+    ],
+    "fontes": [
+      "https://abastek.com/quem-somos/",
+      "https://www.linkedin.com/company/abastekautomacao/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 40,
+    "slug": "altran",
+    "nome": "Capgemini Engineering (ex-Altran)",
+    "unidades": [
+      {
+        "cidade": "Betim",
+        "uf": "MG"
+      },
+      {
+        "cidade": "Hortolândia",
+        "uf": "SP"
+      },
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Automotivo",
+      "Indústria"
+    ],
+    "resumo": "Presta serviços de engenharia de produto, desenvolvimento e validação de software embarcado para fabricantes.",
+    "tecnologias": [
+      "Software embarcado",
+      "Engenharia de sistemas",
+      "Testes"
+    ],
+    "fontes": [
+      "https://www.capgemini.com/br-pt/quem-somos/nossas-marcas/",
+      "https://www.linkedin.com/company/capgemini-engineering/"
+    ],
+    "revisado_em": "2026-12-18",
+    "pendencias": []
+  },
+  {
+    "id": 41,
+    "slug": "msx-international",
+    "nome": "MSX International (Zeentech)",
+    "unidades": [
+      {
+        "cidade": "Betim",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "Prestou serviços de engenharia automotiva em Betim, com desenvolvimento de software embarcado em C e C++ e análise de componentes eletrônicos.",
+    "tecnologias": [
+      "Software embarcado",
+      "C/C++",
+      "Eletrônica veicular"
+    ],
+    "fontes": [
+      "https://www.msxi.com/",
+      "https://www.linkedin.com/company/msx-international-do-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 42,
+    "slug": "ativa-solucoes-tecnologicas",
+    "nome": "ATIVA Soluções Tecnológicas",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve equipamentos de comunicação para coleta de dados e gerenciamento remoto de máquinas e instalações.",
+    "tecnologias": [
+      "IoT",
+      "M2M",
+      "Telemetria"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/ativa-solucoes/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 43,
+    "slug": "biquad-broadcast",
+    "nome": "Biquad Broadcast",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Radiodifusão"
+    ],
+    "resumo": "Desenvolve consoles, processadores de áudio e outros equipamentos para estúdios e emissoras de rádio.",
+    "tecnologias": [
+      "Processamento de áudio",
+      "Áudio digital"
+    ],
+    "fontes": [
+      "https://www.biquadbroadcast.com.br/empresa/",
+      "https://www.linkedin.com/company/biquadbroadcast/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 44,
+    "slug": "dometek",
+    "nome": "Dometek",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automação residencial"
+    ],
+    "resumo": "Desenvolve produtos eletrônicos para comandar equipamentos e automatizar funções residenciais.",
+    "tecnologias": [
+      "Automação",
+      "Controle de dispositivos"
+    ],
+    "fontes": [
+      "https://dometek.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 45,
+    "slug": "exsto",
+    "nome": "Exsto Automation",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Educação",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve bancadas didáticas de automação e robótica e integra sistemas para processos industriais.",
+    "tecnologias": [
+      "Automação industrial",
+      "Robótica",
+      "Instrumentação"
+    ],
+    "fontes": [
+      "https://www.exsto.com.br",
+      "https://www.linkedin.com/company/exsto-automation/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 46,
+    "slug": "hitachi-kokusai-linear",
+    "nome": "Kokusai Denki Electric Linear",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Radiodifusão",
+      "Telecomunicações"
+    ],
+    "resumo": "Projeta e fabrica transmissores, retransmissores e sistemas de codificação e multiplexação para emissoras de televisão.",
+    "tecnologias": [
+      "TV digital",
+      "Radiofrequência",
+      "Multiplexação"
+    ],
+    "fontes": [
+      "https://www.lineardenki.com.br/corporate/type_corporate.html",
+      "https://www.lineardenki.com.br/news/2024/PDF/informativo-troca-de-marca_por.pdf#page=1"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 47,
+    "slug": "inatel-competence-center",
+    "nome": "Inatel Competence Center",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Telecomunicações",
+      "Design House"
+    ],
+    "resumo": "Desenvolve produtos e sistemas de comunicação em projetos de pesquisa e engenharia para empresas.",
+    "tecnologias": [
+      "Hardware",
+      "Software embarcado",
+      "Comunicação sem fio"
+    ],
+    "fontes": [
+      "https://inatel.br/icc/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 48,
+    "slug": "intelbras",
+    "nome": "Intelbras",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      },
+      {
+        "cidade": "São José",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Telecomunicações",
+      "Energia"
+    ],
+    "resumo": "Desenvolve equipamentos de segurança eletrônica, comunicação e redes, como câmeras e controladores de acesso.",
+    "tecnologias": [
+      "Videomonitoramento",
+      "Redes sem fio",
+      "Controle de acesso"
+    ],
+    "fontes": [
+      "https://www.intelbras.com.br/",
+      "https://www.linkedin.com/company/intelbras/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 49,
+    "slug": "intelliges",
+    "nome": "Intelliges",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House"
+    ],
+    "resumo": "Projeta hardware e desenvolve firmware com ou sem sistema operacional de tempo real para produtos de clientes.",
+    "tecnologias": [
+      "Firmware",
+      "RTOS",
+      "STM32",
+      "ESP32",
+      "ARM Cortex"
+    ],
+    "fontes": [
+      "https://www.intelliges.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 50,
+    "slug": "jfl-alarmes",
+    "nome": "JFL Alarmes",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança"
+    ],
+    "resumo": "Desenvolve centrais de alarme, sensores e eletrificadores de cerca para segurança patrimonial.",
+    "tecnologias": [
+      "Sensores",
+      "Alarmes",
+      "Comunicação sem fio"
+    ],
+    "fontes": [
+      "https://www.jfl.com.br/",
+      "https://www.linkedin.com/company/jflalarmes/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 51,
+    "slug": "kva",
+    "nome": "KVA",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia",
+      "Indústria"
+    ],
+    "resumo": "Fabrica controladores para automatizar a partida, a operação e a proteção de grupos geradores e motobombas.",
+    "tecnologias": [
+      "Controladores eletrônicos",
+      "Automação"
+    ],
+    "fontes": [
+      "https://kva.com.br/",
+      "https://kva.com.br/produtos/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 52,
+    "slug": "leucotron",
+    "nome": "Leucotron Tech",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Telecomunicações",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve centrais de comunicação e presta serviços de industrialização de produtos eletrônicos para outras empresas.",
+    "tecnologias": [
+      "Telefonia IP",
+      "Centrais telefônicas",
+      "Eletrônica"
+    ],
+    "fontes": [
+      "https://leucotron.com.br/quem-somos/",
+      "https://leucotron.com.br/",
+      "https://www.linkedin.com/company/leucotron/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 53,
+    "slug": "lider",
+    "nome": "Lider Indústria Eletrônica",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Automação residencial"
+    ],
+    "resumo": "Desenvolve equipamentos de segurança eletrônica, interfonia e controle de acesso para edificações.",
+    "tecnologias": [
+      "Interfonia",
+      "Controle de acesso"
+    ],
+    "fontes": [
+      "https://www.lidermg.com.br/empresa",
+      "https://www.lidermg.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 54,
+    "slug": "lumenx",
+    "nome": "Lumenx",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automação residencial",
+      "Iluminação"
+    ],
+    "resumo": "Produz interruptores sensíveis ao toque e soluções de controle de iluminação residencial.",
+    "tecnologias": [
+      "Sensores de toque",
+      "Controle de iluminação"
+    ],
+    "fontes": [
+      "https://lumenx.com.br/",
+      "https://www.linkedin.com/company/lumenx-ind-e-com-de-prod-eletr-ltda/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 55,
+    "slug": "nice",
+    "nome": "Nice Brasil",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automação residencial",
+      "Segurança"
+    ],
+    "resumo": "Desenvolve automatizadores e sistemas eletrônicos de comando para portões e garagens.",
+    "tecnologias": [
+      "Automação de portões",
+      "Controle de acesso"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/nice-spa/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 56,
+    "slug": "pd-solucoes",
+    "nome": "PD Soluções em Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House"
+    ],
+    "resumo": "Desenvolve hardware e software sob encomenda e integra os dispositivos às aplicações dos clientes.",
+    "tecnologias": [
+      "Hardware",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://pdsolucoes.com.br/pt",
+      "https://www.linkedin.com/company/pdsolucoes/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 57,
+    "slug": "pixel-ti",
+    "nome": "Pixel TI",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Telecomunicações"
+    ],
+    "resumo": "Projeta e fabrica dispositivos de comunicação sem fio e o software utilizado nesses equipamentos.",
+    "tecnologias": [
+      "Hardware",
+      "Comunicação sem fio"
+    ],
+    "fontes": [
+      "https://pixelti.com.br/quem-somos/",
+      "https://www.linkedin.com/company/pixel-ti/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 58,
+    "slug": "rwtech",
+    "nome": "RWTech",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Automação comercial"
+    ],
+    "resumo": "Desenvolve relógios de ponto e software para registrar e gerenciar a jornada de trabalho.",
+    "tecnologias": [
+      "Controle de acesso",
+      "Registro de ponto"
+    ],
+    "fontes": [
+      "https://www.rwtech.com.br/",
+      "https://www.linkedin.com/company/rwtech/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 59,
+    "slug": "sanders",
+    "nome": "Sanders do Brasil",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde"
+    ],
+    "resumo": "Desenvolve equipamentos hospitalares para limpeza, desinfecção, secagem e esterilização de materiais.",
+    "tecnologias": [
+      "Automação",
+      "Controle de processos"
+    ],
+    "fontes": [
+      "https://sandersdobrasil.com.br/empresa",
+      "https://www.linkedin.com/company/sanders-do-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 60,
+    "slug": "sense",
+    "nome": "TE Connectivity (Sense Eletrônica)",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve sensores e interfaces de comunicação para monitoramento e controle de processos industriais.",
+    "tecnologias": [
+      "Sensores",
+      "Automação industrial",
+      "Redes industriais",
+      "Ultrassom"
+    ],
+    "fontes": [
+      "https://www.sense.com.br/site/empresa",
+      "https://www.linkedin.com/company/sense-eletronica-oficial/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 61,
+    "slug": "tsda",
+    "nome": "TSDA",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Radiodifusão",
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve equipamentos para monitorar e controlar remotamente instalações de radiodifusão e telecomunicações.",
+    "tecnologias": [
+      "Telemetria",
+      "M2M",
+      "Controle remoto"
+    ],
+    "fontes": [
+      "https://www.tsda.com.br/empresa",
+      "https://www.tsda.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 62,
+    "slug": "teletronix",
+    "nome": "Teletronix",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Radiodifusão"
+    ],
+    "resumo": "Projeta, fabrica e testa transmissores e equipamentos eletrônicos para emissoras de rádio.",
+    "tecnologias": [
+      "Radiofrequência",
+      "Transmissores de rádio"
+    ],
+    "fontes": [
+      "https://teletronix.com.br/sobre/",
+      "https://teletronix.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 63,
+    "slug": "volt",
+    "nome": "Volt Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Santa Rita do Sapucaí",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia",
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve fontes, nobreaks e soluções para alimentar equipamentos de rede de provedores de internet.",
+    "tecnologias": [
+      "Fontes de alimentação",
+      "Nobreaks",
+      "PoE"
+    ],
+    "fontes": [
+      "https://volt.ind.br/",
+      "https://www.linkedin.com/company/volt-tecnologia-oficial/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 64,
+    "slug": "philips",
+    "nome": "Philips",
+    "unidades": [
+      {
+        "cidade": "Varginha",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde"
+    ],
+    "resumo": "Desenvolve e produz equipamentos de diagnóstico por imagem, incluindo tomógrafos na unidade de Varginha.",
+    "tecnologias": [
+      "Diagnóstico por imagem",
+      "Tomografia computadorizada"
+    ],
+    "fontes": [
+      "https://www.philips.com.br/about/news-and-insights/press-release/philips-amplia-centro-de-p-e-d-em-varginha-e-consolida-brasil-como-hub-global-de-inovacao-em-monitorizacao-hospitalar",
+      "https://www.philips.com.br/a-w/about/news/archive/standard/news/press/2025/20251120-philips-begins-national-production-of-the-ct-5300-scanner-fully-integrated-with-artificial-intelligence.html"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 65,
+    "slug": "signify-philips-light",
+    "nome": "Signify (Philips Lighting)",
+    "unidades": [
+      {
+        "cidade": "Varginha",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Iluminação"
+    ],
+    "resumo": "Desenvolve e fabrica em Varginha as luminárias LED Philips SlimPerform, com recursos de localização para o varejo.",
+    "tecnologias": [
+      "LED",
+      "Iluminação conectada"
+    ],
+    "fontes": [
+      "https://www.signify.com/pt-br/our-company/news/press-releases/2022/20220701-new-philips-slimperform-led-luminaires-bring-to-brazil-the-power-of-geolocation-through-light-in-supermarkets-and-shops",
+      "https://www.signify.com/pt-br"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 66,
+    "slug": "fortron-tecnologia-agricola",
+    "nome": "Fortron Tecnologia Agrícola",
+    "unidades": [
+      {
+        "cidade": "Campo Mourão",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Agronegócio"
+    ],
+    "resumo": "Desenvolve controladores para aplicação de insumos em taxa variável em máquinas agrícolas.",
+    "tecnologias": [
+      "Agricultura de precisão",
+      "Controle de taxa variável"
+    ],
+    "fontes": [
+      "https://tech.fortron.com.br/",
+      "https://www.linkedin.com/company/fortronagriculture/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 67,
+    "slug": "auro-tecnologia",
+    "nome": "Auro Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Energia",
+      "Instrumentação"
+    ],
+    "resumo": "Fornece instrumentos e integra sistemas de monitoramento de barragens e usinas hidrelétricas.",
+    "tecnologias": [
+      "Sensores",
+      "Aquisição de dados",
+      "Telemetria"
+    ],
+    "fontes": [
+      "https://aurotecnologia.com.br/sobre-nos/",
+      "https://www.linkedin.com/company/auro-tecnologia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 68,
+    "slug": "exati-tecnologia",
+    "nome": "Exati Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Iluminação",
+      "Infraestrutura urbana"
+    ],
+    "resumo": "Desenvolve firmware em C e integra dispositivos de iluminação e outros equipamentos urbanos à plataforma de telegestão Exati IoT Hub.",
+    "tecnologias": [
+      "IoT",
+      "Telegestão",
+      "Firmware",
+      "C"
+    ],
+    "fontes": [
+      "https://conteudo.exati.com.br/iot-hub",
+      "https://www.linkedin.com/company/exati-tecnologia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 69,
+    "slug": "fiscateltech",
+    "nome": "Fiscaltech",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve equipamentos de fiscalização de velocidade, pesagem de veículos em movimento e cobrança automática de pedágio.",
+    "tecnologias": [
+      "Radar",
+      "Pesagem em movimento",
+      "Pedágio eletrônico"
+    ],
+    "fontes": [
+      "https://www.fiscaltech.com.br/portfolio.html"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 70,
+    "slug": "human-robotics",
+    "nome": "Human Robotics",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Robótica"
+    ],
+    "resumo": "Desenvolve robôs móveis da linha Robios para atendimento, interação e deslocamento em ambientes internos.",
+    "tecnologias": [
+      "Robótica móvel",
+      "Inteligência artificial"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/human-robotics/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 71,
+    "slug": "topdata",
+    "nome": "Topdata",
+    "unidades": [
+      {
+        "cidade": "Curitiba",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Automação comercial"
+    ],
+    "resumo": "Fabrica relógios de ponto, catracas e terminais de controle de acesso.",
+    "tecnologias": [
+      "Registro de ponto",
+      "Controle de acesso",
+      "Biometria"
+    ],
+    "fontes": [
+      "https://www.topdata.com.br/relogio-ponto-catracas/curitiba/",
+      "https://www.linkedin.com/company/topdata/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 72,
+    "slug": "parque-tecnologico-itaipu-pti",
+    "nome": "Itaipu Parquetec",
+    "unidades": [
+      {
+        "cidade": "Foz do Iguaçu",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Energia",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve sistemas embarcados e soluções para automação e simulação de sistemas elétricos em projetos de pesquisa aplicada.",
+    "tecnologias": [
+      "Sistemas embarcados",
+      "Automação industrial",
+      "Simulação"
+    ],
+    "fontes": [
+      "https://www.itaipuparquetec.org.br/novo-centro-de-desenvolvimento-tecnologico-consolida-pti-br-como-referencia-em-inovacao/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 73,
+    "slug": "trimble-inc",
+    "nome": "Platform Science Brasil (antiga Trimble Transportation)",
+    "unidades": [
+      {
+        "cidade": "Londrina",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Logística"
+    ],
+    "resumo": "A equipe da antiga Trimble Transportation integra tecnologia de bordo e telemetria para acompanhar e gerenciar frotas.",
+    "tecnologias": [
+      "Telemetria",
+      "Computadores de bordo",
+      "Gestão de frotas"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/on-ps/",
+      "https://news.trimble.com/2025-02-10-Platform-Science-Completes-Acquisition-of-Trimbles-Global-Transportation-Telematics-Business-Units"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 74,
+    "slug": "henry",
+    "nome": "Henry Equipamentos",
+    "unidades": [
+      {
+        "cidade": "Pinhais",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Automação comercial"
+    ],
+    "resumo": "Desenvolve relógios eletrônicos de ponto e dispositivos de identificação e controle de acesso.",
+    "tecnologias": [
+      "Registro de ponto",
+      "Controle de acesso",
+      "Biometria"
+    ],
+    "fontes": [
+      "https://www.henry.com.br/",
+      "https://www.linkedin.com/company/henry-equipamentos/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 75,
+    "slug": "fiat-chrysler-automobiles",
+    "nome": "Stellantis",
+    "unidades": [
+      {
+        "cidade": "Goiana",
+        "uf": "PE"
+      },
+      {
+        "cidade": "Betim",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "Integra sistemas eletrônicos de controle e conectividade aos veículos das marcas do grupo, incluindo os produzidos em Goiana.",
+    "tecnologias": [
+      "Eletrônica veicular",
+      "Sistemas de controle"
+    ],
+    "fontes": [
+      "https://www.media.stellantis.com/br-pt/corporate/press/producao-de-modelo-inedito-da-fiat-e-do-novo-jeep-avenger-abre-1-500-vagas-nas-fabricas-da-stellantis-no-brasil",
+      "https://www.media.stellantis.com/br-pt/corporate/press/stellantis-confirma-producao-local-dos-leapmotor-b10-e-c10-no-brasil-e-desenvolvimento-da-primeira-tecnologia-reev-flex-do-mundo?trk=article-ssr-frontend-pulse_little-text-block"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 76,
+    "slug": "cesar",
+    "nome": "CESAR",
+    "unidades": [
+      {
+        "cidade": "Recife",
+        "uf": "PE"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Indústria"
+    ],
+    "resumo": "Realiza projetos de pesquisa e desenvolvimento de produtos conectados, integrando eletrônica e software.",
+    "tecnologias": [
+      "Hardware",
+      "Software embarcado",
+      "IoT"
+    ],
+    "fontes": [
+      "https://cesar.org.br/quem-somos/",
+      "https://www.linkedin.com/company/cesar/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 77,
+    "slug": "mirakulo-software-ltda",
+    "nome": "Mirakulo",
+    "unidades": [
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Radiodifusão",
+      "Eletrônica de consumo"
+    ],
+    "resumo": "Desenvolve o middleware AstroTV para recepção de TV digital e execução de aplicações interativas em televisores.",
+    "tecnologias": [
+      "TV digital",
+      "Middleware",
+      "Ginga"
+    ],
+    "fontes": [
+      "https://mirakulo.com/novo/br/index.html",
+      "https://www.mirakulo.com/novo/en/sobre.html"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 78,
+    "slug": "halliburton",
+    "nome": "Halliburton",
+    "unidades": [
+      {
+        "cidade": "Rio de Janeiro",
+        "uf": "RJ"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Petróleo e gás",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve ferramentas e sistemas de medição para operações de exploração e produção de petróleo e gás.",
+    "tecnologias": [
+      "Instrumentação",
+      "Sistemas de medição"
+    ],
+    "fontes": [
+      "https://www.halliburton.com/",
+      "https://www.linkedin.com/company/halliburton/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 79,
+    "slug": "valle-solucoes",
+    "nome": "Valle Soluções",
+    "unidades": [
+      {
+        "cidade": "Guamaré",
+        "uf": "RN"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Indústria",
+      "Agronegócio"
+    ],
+    "resumo": "Desenvolve produtos e projetos personalizados para automação e monitoramento remoto de instalações industriais e agrícolas.",
+    "tecnologias": [
+      "Telemetria",
+      "Automação industrial",
+      "Monitoramento remoto"
+    ],
+    "fontes": [
+      "https://www.vallesolucoes.com/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 80,
+    "slug": "exatron",
+    "nome": "Exatron",
+    "unidades": [
+      {
+        "cidade": "Canoas",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automação residencial",
+      "Iluminação"
+    ],
+    "resumo": "Projeta dispositivos de automação predial e residencial para controlar a iluminação e reduzir o consumo de energia.",
+    "tecnologias": [
+      "Sensores de presença",
+      "Temporizadores",
+      "Controle de iluminação"
+    ],
+    "fontes": [
+      "https://www.exatron.com.br/quem-somos/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 81,
+    "slug": "premium-industria-eletronica-ltda",
+    "nome": "Premium Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Caxias do Sul",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Agronegócio",
+      "Transportes"
+    ],
+    "resumo": "Desenvolve sistemas eletrônicos para máquinas agrícolas, implementos de plantio e implementos rodoviários.",
+    "tecnologias": [
+      "Eletrônica veicular",
+      "Controle de implementos"
+    ],
+    "fontes": [
+      "https://www.premiumtecnologia.com.br/categorias"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 82,
+    "slug": "ossystems",
+    "nome": "OS Systems",
+    "unidades": [
+      {
+        "cidade": "Pelotas",
+        "uf": "RS"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Indústria"
+    ],
+    "resumo": "Adapta e mantém distribuições Linux e pacotes de suporte a placas para equipamentos de clientes.",
+    "tecnologias": [
+      "Linux embarcado",
+      "Yocto Project",
+      "BSP"
+    ],
+    "fontes": [
+      "https://www.ossystems.com.br/",
+      "https://www.linkedin.com/company/ossystems/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 83,
+    "slug": "teksea",
+    "nome": "TekSea",
+    "unidades": [
+      {
+        "cidade": "Blumenau",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Naval",
+      "Energia"
+    ],
+    "resumo": "Desenvolve sistemas de alimentação elétrica, automação e monitoramento para embarcações.",
+    "tecnologias": [
+      "Automação",
+      "Eletrônica de potência",
+      "Monitoramento"
+    ],
+    "fontes": [
+      "https://teksea.net/",
+      "https://www.linkedin.com/company/teksea/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 84,
+    "slug": "scc4",
+    "nome": "SCC4",
+    "unidades": [
+      {
+        "cidade": "Florianópolis",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Logística",
+      "Instrumentação"
+    ],
+    "resumo": "Oferece o BoxCubo para medir volumes e automatizar o processamento de encomendas na operação postal.",
+    "tecnologias": [
+      "Medição dimensional",
+      "Automação logística"
+    ],
+    "fontes": [
+      "https://boxcubo.com.br/",
+      "https://www.linkedin.com/company/scc4/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 85,
+    "slug": "weg",
+    "nome": "WEG",
+    "unidades": [
+      {
+        "cidade": "Jaraguá do Sul",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Energia"
+    ],
+    "resumo": "Desenvolve inversores de frequência, acionamentos e controladores para motores e processos industriais.",
+    "tecnologias": [
+      "Inversores de frequência",
+      "Eletrônica de potência",
+      "Automação industrial"
+    ],
+    "fontes": [
+      "https://www.weg.net/institutional/BR/pt/",
+      "https://www.linkedin.com/company/weg/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 86,
+    "slug": "ageon",
+    "nome": "Ageon",
+    "unidades": [
+      {
+        "cidade": "Palhoça",
+        "uf": "SC"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Climatização"
+    ],
+    "resumo": "Fabrica controladores de temperatura e inversores para refrigeração, climatização e automação de máquinas.",
+    "tecnologias": [
+      "Controle de temperatura",
+      "Inversores de frequência"
+    ],
+    "fontes": [
+      "https://www.ageon.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 87,
+    "slug": "biosensor",
+    "nome": "Biosensor",
+    "unidades": [
+      {
+        "cidade": "Americana",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde"
+    ],
+    "resumo": "Produz bombas de infusão para controlar a administração de fluidos e medicamentos em pacientes.",
+    "tecnologias": [
+      "Bombas de infusão",
+      "Controle de fluxo"
+    ],
+    "fontes": [
+      "https://www.biosensor.com.br/sobre.html",
+      "https://www.biosensor.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 88,
+    "slug": "treetech-sistemas-digitais-ltda",
+    "nome": "Treetech Sistemas Digitais",
+    "unidades": [
+      {
+        "cidade": "Atibaia",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve sensores e equipamentos que acompanham a condição de transformadores e outros ativos de subestações.",
+    "tecnologias": [
+      "Sensores",
+      "Monitoramento de condição"
+    ],
+    "fontes": [
+      "https://treetech.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 89,
+    "slug": "omnilink",
+    "nome": "Omnilink",
+    "unidades": [
+      {
+        "cidade": "Barueri",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Logística"
+    ],
+    "resumo": "Desenvolve rastreadores e soluções de telemetria para veículos e cargas.",
+    "tecnologias": [
+      "Telemetria",
+      "Rastreamento",
+      "Gestão de frotas"
+    ],
+    "fontes": [
+      "https://www.omnilink.com.br/",
+      "https://www.linkedin.com/company/omnilinkbr/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 90,
+    "slug": "honeywell",
+    "nome": "Honeywell Technologies",
+    "unidades": [
+      {
+        "cidade": "Barueri",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Indústria",
+      "Segurança"
+    ],
+    "resumo": "Fornece equipamentos e integra sistemas de automação, instrumentação e controle de acesso para instalações industriais.",
+    "tecnologias": [
+      "Automação industrial",
+      "Controle de acesso",
+      "Instrumentação"
+    ],
+    "fontes": [
+      "https://www.honeywell.com/en-us/global/pt-br",
+      "https://www.linkedin.com/company/honeywell/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 91,
+    "slug": "agrosmart",
+    "nome": "Agrosmart",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Agronegócio"
+    ],
+    "resumo": "Combina medições de campo e dados climáticos em uma plataforma para monitoramento de lavouras e decisão de irrigação.",
+    "tecnologias": [
+      "IoT",
+      "Sensores climáticos",
+      "Telemetria"
+    ],
+    "fontes": [
+      "https://agrosmart.com.br/",
+      "https://www.linkedin.com/company/agrosmart/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 92,
+    "slug": "bosch",
+    "nome": "Bosch",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve soluções de controle eletrônico e sensoriamento para sistemas automotivos e industriais.",
+    "tecnologias": [
+      "Eletrônica veicular",
+      "Sensores",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://www.bosch.com.br/",
+      "https://www.linkedin.com/company/boschbrasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 93,
+    "slug": "ci-t",
+    "nome": "CI&T",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Saúde",
+      "Automotivo"
+    ],
+    "resumo": "Desenvolve software para integrar dispositivos médicos conectados a plataformas de atendimento e monitoramento.",
+    "tecnologias": [
+      "Dispositivos conectados",
+      "IoT",
+      "Integração de sistemas"
+    ],
+    "fontes": [
+      "https://ciandt.com/pt-br/industrias/ciencias-da-vida-e-saude/medtech",
+      "https://ciandt.com/br/pt-br/automotivo"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 94,
+    "slug": "cnpem",
+    "nome": "CNPEM (LNLS)",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Pesquisa",
+      "Instrumentação"
+    ],
+    "resumo": "Projeta instrumentação eletrônica e sistemas de aquisição e controle para o acelerador de partículas Sirius e seus experimentos.",
+    "tecnologias": [
+      "Eletrônica digital",
+      "Aquisição de dados",
+      "Automação"
+    ],
+    "fontes": [
+      "https://lnls.cnpem.br/grupos/gie/",
+      "https://lnls.cnpem.br/grupos/iea/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 95,
+    "slug": "dma-ind-e-tecnologia",
+    "nome": "DMA Indústria e Tecnologia",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Indústria"
+    ],
+    "resumo": "Projeta placas, desenvolve firmware e fabrica equipamentos para aplicações industriais, com integração a aplicativos e sistemas web.",
+    "tecnologias": [
+      "Firmware",
+      "PCB",
+      "Radiofrequência",
+      "Sensores"
+    ],
+    "fontes": [
+      "https://www.dma.ind.br/",
+      "https://www.linkedin.com/company/mecanica-avancada-dma/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 96,
+    "slug": "idea-electronic-systems",
+    "nome": "Grupo Idea! Sistemas Eletrônicos",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Telecomunicações",
+      "Microeletrônica"
+    ],
+    "resumo": "O grupo desenvolve transceptores de alta velocidade e circuitos integrados para comunicação por fibra óptica.",
+    "tecnologias": [
+      "ASIC",
+      "Fotônica",
+      "Transceptores ópticos"
+    ],
+    "fontes": [
+      "https://www2.unicamp.br/estatico-2023/ju/noticias/2022/04/26/grupo-idea-renova-parceria-com-unicamp-e-aposta-em-tecnologias-para/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 97,
+    "slug": "kasco-pesquisa-e-desenvolvimento",
+    "nome": "Kasco AI",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Indústria"
+    ],
+    "resumo": "Integra visão computacional e processamento local de dados a sistemas de monitoramento e automação industrial.",
+    "tecnologias": [
+      "IoT",
+      "Visão computacional",
+      "Computação de borda"
+    ],
+    "fontes": [
+      "https://portal.kasco.ai/sobre-nos/",
+      "https://www.linkedin.com/company/kascoai/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 98,
+    "slug": "kryptus",
+    "nome": "Kryptus",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Segurança",
+      "Defesa"
+    ],
+    "resumo": "Desenvolve módulos de segurança em hardware, como o kNET HSM, para proteger chaves e operações criptográficas.",
+    "tecnologias": [
+      "HSM",
+      "Hardware criptográfico",
+      "IoT"
+    ],
+    "fontes": [
+      "https://kryptus.com/knet-hsm/",
+      "https://www.linkedin.com/company/kryptus/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 99,
+    "slug": "mecatron",
+    "nome": "Mecatron",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Indústria",
+      "Design House"
+    ],
+    "resumo": "A empresa júnior da Unicamp desenvolve projetos de controle e automação de máquinas sob encomenda.",
+    "tecnologias": [
+      "Automação industrial",
+      "Controle de máquinas"
+    ],
+    "fontes": [
+      "https://www.mecatron.org.br/",
+      "https://www.mecatron.org.br/a-empresa"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 100,
+    "slug": "onerf-networks",
+    "nome": "OneRF Networks",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Indústria",
+      "Energia"
+    ],
+    "resumo": "Projeta dispositivos e redes de comunicação sem fio para conectar sensores e medidores industriais.",
+    "tecnologias": [
+      "IoT",
+      "Hardware",
+      "Firmware",
+      "Comunicação sem fio"
+    ],
+    "fontes": [
+      "https://www.onerf.com.br/",
+      "https://www.linkedin.com/company/onerf/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 101,
+    "slug": "padtec",
+    "nome": "Padtec",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve equipamentos de transmissão e amplificação de sinais para redes ópticas de alta capacidade.",
+    "tecnologias": [
+      "DWDM",
+      "Fibra óptica",
+      "Transmissão óptica"
+    ],
+    "fontes": [
+      "https://www.padtec.com.br/",
+      "https://www.padtec.com.br/padtec-e-3trend-firmam-parceria-estrategica-com-foco-em-projetos-de-missao-critica/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 102,
+    "slug": "planeta-informatica",
+    "nome": "Planeta Informática",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Telecomunicações",
+      "Segurança"
+    ],
+    "resumo": "Desenvolve produtos e sistemas personalizados de automação e segurança com cartões inteligentes com e sem contato.",
+    "tecnologias": [
+      "Cartões inteligentes",
+      "Controle de acesso",
+      "Automação"
+    ],
+    "fontes": [
+      "https://www.planeta.inf.br/br/",
+      "https://www.linkedin.com/company/planeta-inform%C3%A1tica/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 103,
+    "slug": "positron-stoneridge",
+    "nome": "Stoneridge Brasil (Pósitron)",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo",
+      "Segurança"
+    ],
+    "resumo": "Desenvolve alarmes automotivos, rastreadores e equipamentos de segurança veicular comercializados sob a marca Pósitron.",
+    "tecnologias": [
+      "Alarmes",
+      "Rastreamento",
+      "Eletrônica veicular"
+    ],
+    "fontes": [
+      "https://positron.com.br/a-positron/quem-somos",
+      "https://www.linkedin.com/company/pst/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 104,
+    "slug": "profusion",
+    "nome": "ProFUSION",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Eletrônica de consumo",
+      "Design House"
+    ],
+    "resumo": "Desenvolve e integra software de multimídia e conectividade em dispositivos embarcados para clientes.",
+    "tecnologias": [
+      "Linux embarcado",
+      "Multimídia",
+      "Conectividade"
+    ],
+    "fontes": [
+      "https://profusion.mobi/",
+      "https://www.linkedin.com/company/profusion-mobi/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 105,
+    "slug": "start-lighting-division",
+    "nome": "Star Lighting Division",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Iluminação"
+    ],
+    "resumo": "Desenvolve controladores e soluções personalizadas de iluminação para fachadas e projetos arquitetônicos.",
+    "tecnologias": [
+      "LED",
+      "Controle de iluminação"
+    ],
+    "fontes": [
+      "https://site.star.ind.br/empresa/",
+      "https://www.linkedin.com/company/star-lighting-division/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 106,
+    "slug": "tarvos",
+    "nome": "Tarvos",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Agronegócio"
+    ],
+    "resumo": "Desenvolve armadilhas eletrônicas para detectar e acompanhar a presença de pragas nas lavouras.",
+    "tecnologias": [
+      "Armadilhas eletrônicas",
+      "IoT",
+      "Monitoramento remoto"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/tarvosagro/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 107,
+    "slug": "transdata",
+    "nome": "Transdata",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes"
+    ],
+    "resumo": "Desenvolve equipamentos de bordo e sistemas de bilhetagem e gestão do transporte coletivo.",
+    "tecnologias": [
+      "Bilhetagem eletrônica",
+      "Validadores",
+      "Telemetria"
+    ],
+    "fontes": [
+      "https://www.itstransdata.com/",
+      "https://www.linkedin.com/company/somostransdata/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 108,
+    "slug": "udev",
+    "nome": "uDEV Soluções Tecnológicas",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Automotivo"
+    ],
+    "resumo": "Desenvolve placas e dispositivos eletrônicos para clientes, incluindo aplicações automotivas e sensores conectados.",
+    "tecnologias": [
+      "Hardware",
+      "PCB",
+      "Sensores",
+      "IoT"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/udev-hwit/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 109,
+    "slug": "v2com",
+    "nome": "V2COM (Grupo WEG)",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Energia",
+      "Indústria"
+    ],
+    "resumo": "A equipe de Campinas desenvolve equipamentos e sistemas para telemedição e automação de redes elétricas no grupo WEG.",
+    "tecnologias": [
+      "IoT",
+      "Telemetria",
+      "Medição inteligente"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/v2com/",
+      "https://developers.weg.net/institutional/BR/pt/news/produtos-e-solucoes/weg-conclui-aquisicao-total-da-v2com-e-fortalece-atuacao-em-negocios-digitais"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 110,
+    "slug": "vital-tech",
+    "nome": "Vital Tech",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Indústria"
+    ],
+    "resumo": "Projeta e fabrica painéis eletrônicos de LED para sinalização rodoviária e comunicação industrial.",
+    "tecnologias": [
+      "Painéis eletrônicos",
+      "LED"
+    ],
+    "fontes": [
+      "https://vitaltech.com.br/sobre_vitaltech/",
+      "https://www.linkedin.com/company/vitaltech-painelled/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 111,
+    "slug": "von-braun-labs",
+    "nome": "Von Braun Labs",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Pesquisa",
+      "Microeletrônica"
+    ],
+    "resumo": "Desenvolve projetos de pesquisa aplicada em identificação por radiofrequência, eletrônica e sistemas embarcados.",
+    "tecnologias": [
+      "RFID",
+      "Hardware",
+      "Sistemas embarcados"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/cpa-wernher-von-braun/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 112,
+    "slug": "driller",
+    "nome": "Driller",
+    "unidades": [
+      {
+        "cidade": "Carapicuíba",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde"
+    ],
+    "resumo": "Fabrica motores e equipamentos eletrônicos de uso cirúrgico e odontológico.",
+    "tecnologias": [
+      "Controle de motores",
+      "Instrumentação cirúrgica"
+    ],
+    "fontes": [
+      "https://driller.com.br/",
+      "https://www.linkedin.com/company/driller/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 113,
+    "slug": "cnz-engenharia-eletronica",
+    "nome": "CNZ Engenharia Eletrônica",
+    "unidades": [
+      {
+        "cidade": "Cotia",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve produtos eletrônicos sob encomenda, incluindo projeto de placas e programação de controladores.",
+    "tecnologias": [
+      "Hardware",
+      "PCB",
+      "Firmware"
+    ],
+    "fontes": [
+      "https://www.cnz.com.br/servicos.php",
+      "https://www.linkedin.com/company/cnz-engenharia-eletronica/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 114,
+    "slug": "trw-automotive",
+    "nome": "ZF Automotive Brasil (ex-TRW)",
+    "unidades": [
+      {
+        "cidade": "Limeira",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "Desenvolve sistemas de controle e segurança veicular, incluindo as linhas de freios e direção incorporadas da TRW.",
+    "tecnologias": [
+      "Eletrônica veicular",
+      "Sistemas de frenagem",
+      "Controle veicular"
+    ],
+    "fontes": [
+      "https://www.zf.com/brazil/pt/carreiras/carreiras.html",
+      "https://www.linkedin.com/company/zf-group/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 115,
+    "slug": "quimis-aparelhos-cientificos",
+    "nome": "Quimis Aparelhos Científicos",
+    "unidades": [
+      {
+        "cidade": "Diadema",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Instrumentação",
+      "Pesquisa"
+    ],
+    "resumo": "Fabrica equipamentos de laboratório com controle de temperatura e medição de grandezas físico-químicas.",
+    "tecnologias": [
+      "Instrumentação",
+      "Controle de temperatura"
+    ],
+    "fontes": [
+      "https://www.quimis.com.br/empresa/",
+      "https://www.linkedin.com/company/quimis-aparelhos-cient-ficos-ltda/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 116,
+    "slug": "sms-legrand",
+    "nome": "SMS Legrand",
+    "unidades": [
+      {
+        "cidade": "Diadema",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia"
+    ],
+    "resumo": "Desenvolve nobreaks e software para acompanhar remotamente a alimentação elétrica dos equipamentos protegidos.",
+    "tecnologias": [
+      "Nobreaks",
+      "Eletrônica de potência",
+      "Monitoramento remoto"
+    ],
+    "fontes": [
+      "https://www.sms.com.br/",
+      "https://sms.com.br/suporte/downloads/softwares"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 117,
+    "slug": "continental",
+    "nome": "AUMOVIO (ex-Continental Automotive)",
+    "unidades": [
+      {
+        "cidade": "Guarulhos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "A equipe de Guarulhos projeta e valida circuitos eletrônicos automotivos, incluindo placas com microcontroladores e fontes de alimentação.",
+    "tecnologias": [
+      "Microcontroladores",
+      "PCB",
+      "Conversores CC-CC",
+      "Compatibilidade eletromagnética"
+    ],
+    "fontes": [
+      "https://www.aumovio.com/en/company/press/press-releases/20250918-listing.html",
+      "https://jobs.smartrecruiters.com/aumovio/744000154655089"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 118,
+    "slug": "ipec-eletronica",
+    "nome": "IPEC Eletrônica",
+    "unidades": [
+      {
+        "cidade": "Garça",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Automação residencial"
+    ],
+    "resumo": "Fabrica controles remotos, receptores e centrais eletrônicas para automação de portões e segurança.",
+    "tecnologias": [
+      "Controle de acesso",
+      "Radiofrequência",
+      "Alarmes"
+    ],
+    "fontes": [
+      "https://ipec.ind.br/wp-content/uploads/2025/05/catalogo_ipec.pdf#page=2"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 119,
+    "slug": "garen-automacao-de-portoes",
+    "nome": "Garen (FAAC Technologies)",
+    "unidades": [
+      {
+        "cidade": "Garça",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automação residencial",
+      "Segurança"
+    ],
+    "resumo": "Desenvolve automatizadores e centrais de comando para portões e sistemas de controle de acesso.",
+    "tecnologias": [
+      "Automação de portões",
+      "Controle de motores",
+      "Radiofrequência"
+    ],
+    "fontes": [
+      "https://garen.com.br/quem-somos",
+      "https://www.linkedin.com/company/garen-automacao-sa/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 120,
+    "slug": "ppa-conforto-com-seguranca",
+    "nome": "PPA",
+    "unidades": [
+      {
+        "cidade": "Garça",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automação residencial",
+      "Segurança"
+    ],
+    "resumo": "Desenvolve motores, centrais de comando e dispositivos eletrônicos de segurança para controle de acessos.",
+    "tecnologias": [
+      "Automação de portões",
+      "Controle de motores",
+      "Alarmes"
+    ],
+    "fontes": [
+      "https://www.ppa.com.br/produtos"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 121,
+    "slug": "cliptech",
+    "nome": "Cliptech",
+    "unidades": [
+      {
+        "cidade": "Itupeva",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Indústria"
+    ],
+    "resumo": "Desenvolve e fabrica equipamentos eletrônicos e eletromecânicos para automação.",
+    "tecnologias": [
+      "Automação",
+      "Eletrônica de controle"
+    ],
+    "fontes": [
+      "https://cliptech.com.br/",
+      "https://www.linkedin.com/company/cliptechind/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 122,
+    "slug": "tex-equipamentos-eletronicos",
+    "nome": "TEX Equipamentos Eletrônicos",
+    "unidades": [
+      {
+        "cidade": "Itupeva",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve instrumentos para testar a estanqueidade de peças e identificar vazamentos em linhas de produção.",
+    "tecnologias": [
+      "Medição de pressão",
+      "Detecção de vazamentos"
+    ],
+    "fontes": [
+      "https://tex.com.br/empresa/",
+      "https://www.linkedin.com/company/texequipamentos/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 123,
+    "slug": "phi-innovations",
+    "nome": "Phi Innovations",
+    "unidades": [
+      {
+        "cidade": "Mogi Guaçu",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Indústria",
+      "Design House"
+    ],
+    "resumo": "Integra hardware, firmware e Linux embarcado a dispositivos de telemetria e automação industrial.",
+    "tecnologias": [
+      "IoT",
+      "Hardware",
+      "Firmware",
+      "Linux embarcado"
+    ],
+    "fontes": [
+      "https://www.phiinnovations.com/",
+      "https://www.linkedin.com/company/phi-innovations/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 124,
+    "slug": "emc-logic",
+    "nome": "EMC Logic",
+    "unidades": [
+      {
+        "cidade": "Mogi Guaçu",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Indústria",
+      "Design House"
+    ],
+    "resumo": "Presta consultoria, desenvolve software embarcado e oferece treinamento para equipes de engenharia.",
+    "tecnologias": [
+      "Software embarcado",
+      "Firmware"
+    ],
+    "fontes": [
+      "https://emc-logic.com/",
+      "https://www.linkedin.com/company/emc-logic/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 125,
+    "slug": "zettalab",
+    "nome": "ZettaLab",
+    "unidades": [
+      {
+        "cidade": "Morungaba",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve projetos eletrônicos para clientes e acompanha a fabricação e a assistência técnica dos produtos.",
+    "tecnologias": [
+      "Hardware",
+      "Projeto eletrônico"
+    ],
+    "fontes": [
+      "https://zettalab.com.br/sobrenos",
+      "https://www.linkedin.com/company/zettalab-industria-e-comercio-de-tecnologia-eletronica/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 126,
+    "slug": "metroval",
+    "nome": "Metroval",
+    "unidades": [
+      {
+        "cidade": "Nova Odessa",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Instrumentação"
+    ],
+    "resumo": "Projeta instrumentos para medir vazão e controlar a transferência de fluidos em processos industriais.",
+    "tecnologias": [
+      "Medição de vazão",
+      "Instrumentação"
+    ],
+    "fontes": [
+      "https://metroval.com.br/",
+      "https://www.linkedin.com/company/metroval/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 127,
+    "slug": "abc-drives",
+    "nome": "ABC Drives",
+    "unidades": [
+      {
+        "cidade": "Osasco",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Indústria",
+      "Energia"
+    ],
+    "resumo": "Executa projetos de automação e desenvolve sistemas de teste e simulação para acionamentos eletrônicos.",
+    "tecnologias": [
+      "Eletrônica de potência",
+      "Acionamentos",
+      "Automação industrial"
+    ],
+    "fontes": [
+      "https://abcdrives.com.br/",
+      "https://www.linkedin.com/company/abcdrivesbrasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 128,
+    "slug": "jacto",
+    "nome": "Jacto",
+    "unidades": [
+      {
+        "cidade": "Pompeia",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Agronegócio"
+    ],
+    "resumo": "Desenvolve equipamentos de orientação por satélite e controle da aplicação de insumos em máquinas agrícolas.",
+    "tecnologias": [
+      "Agricultura de precisão",
+      "GPS",
+      "Piloto automático"
+    ],
+    "fontes": [
+      "https://jacto.com/brasil/precisionagriculture/agricultura-de-precisao",
+      "https://www.linkedin.com/company/jacto/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 129,
+    "slug": "balmak",
+    "nome": "Balmak",
+    "unidades": [
+      {
+        "cidade": "Santa Bárbara d'Oeste",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Instrumentação",
+      "Saúde"
+    ],
+    "resumo": "Desenvolve balanças eletrônicas para estabelecimentos comerciais, clínicas e aplicações industriais.",
+    "tecnologias": [
+      "Pesagem eletrônica",
+      "Células de carga"
+    ],
+    "fontes": [
+      "https://balmak.com.br/",
+      "https://www.linkedin.com/company/balmak-ind%C3%BAstria-e-com%C3%A9rcio-ltda/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 130,
+    "slug": "dgm-eletronica",
+    "nome": "DGM Eletrônica",
+    "unidades": [
+      {
+        "cidade": "Santo André",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde",
+      "Estética"
+    ],
+    "resumo": "Desenvolve equipamentos programáveis para tratamentos estéticos, com controle por tela sensível ao toque.",
+    "tecnologias": [
+      "Eletroterapia",
+      "Interfaces sensíveis ao toque"
+    ],
+    "fontes": [
+      "https://www.dgmeletronica.com.br/produto/tensor/",
+      "https://www.dgmeletronica.com.br/fabrica-de-aparelhos-para-estetica/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 131,
+    "slug": "comau-do-brasil",
+    "nome": "Comau do Brasil",
+    "unidades": [
+      {
+        "cidade": "Santo André",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Indústria",
+      "Automotivo"
+    ],
+    "resumo": "Desenvolve robôs industriais e integra células de automação e linhas de produção para fabricantes.",
+    "tecnologias": [
+      "Robótica industrial",
+      "Automação industrial",
+      "Controle de movimento"
+    ],
+    "fontes": [
+      "https://www.comau.com/pt-br/about-us/global-presence/",
+      "https://www.linkedin.com/company/comau-do-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 132,
+    "slug": "artebtech",
+    "nome": "Arteb Tech",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Automotivo",
+      "Iluminação"
+    ],
+    "resumo": "Executa projetos e manufatura de conjuntos eletrônicos de LED para iluminação, incluindo aplicações automotivas.",
+    "tecnologias": [
+      "LED",
+      "PCB",
+      "Manufatura eletrônica"
+    ],
+    "fontes": [
+      "https://www.arteb.com.br/arteb-tech/",
+      "https://www.arteb.com.br/contatos-e-unidades/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 133,
+    "slug": "ascael",
+    "nome": "Ascael",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança"
+    ],
+    "resumo": "Produz centrais de alarme e dispositivos de detecção e sinalização de incêndio.",
+    "tecnologias": [
+      "Detecção de incêndio",
+      "Alarmes",
+      "Sensores"
+    ],
+    "fontes": [
+      "https://www.ascael.com.br/",
+      "https://www.linkedin.com/company/ascael-comercial-ltda/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 134,
+    "slug": "edag-do-brasil",
+    "nome": "EDAG do Brasil",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "Desenvolve sistemas eletrônicos para montadoras, incluindo unidades de controle veicular para veículos eletrificados.",
+    "tecnologias": [
+      "Unidades de controle veicular",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://www.edag.com/pt/international/brasil",
+      "https://www.linkedin.com/company/edaggroup/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 135,
+    "slug": "gemalto",
+    "nome": "Thales DIS Brasil (ex-Gemalto)",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Meios de pagamento",
+      "Telecomunicações"
+    ],
+    "resumo": "A divisão de identidade e segurança digital da Thales incorporou a Gemalto e desenvolve cartões inteligentes e tecnologias de autenticação.",
+    "tecnologias": [
+      "Cartões inteligentes",
+      "Identidade digital",
+      "Segurança embarcada"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/thalesdis/",
+      "https://www.thalesgroup.com/en/print/pdf/node/11216#page=1"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 136,
+    "slug": "kostal",
+    "nome": "KOSTAL Brasil",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      },
+      {
+        "cidade": "Cravinhos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "Desenvolve módulos eletrônicos e comandos de interface entre o motorista e os sistemas do veículo.",
+    "tecnologias": [
+      "Eletrônica veicular",
+      "Interruptores",
+      "Módulos de controle"
+    ],
+    "fontes": [
+      "https://www.kostalbrasil.com.br/institucional/kostal-brasil",
+      "https://www.linkedin.com/company/kostal-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 137,
+    "slug": "quantum-group",
+    "nome": "Quantum Group",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "Desenvolve acessórios eletrônicos para automatizar funções de conforto e segurança de veículos.",
+    "tecnologias": [
+      "Eletrônica veicular",
+      "Módulos de controle"
+    ],
+    "fontes": [
+      "https://quantumgroup.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 138,
+    "slug": "toledo-do-brasil",
+    "nome": "Toledo do Brasil",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Instrumentação",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve balanças, indicadores e sistemas automatizados de pesagem para comércio e indústria.",
+    "tecnologias": [
+      "Pesagem eletrônica",
+      "Células de carga",
+      "Automação"
+    ],
+    "fontes": [
+      "https://www.toledobrasil.com/sobre-nos",
+      "https://www.linkedin.com/company/toledo-do-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 139,
+    "slug": "tury-do-brasil",
+    "nome": "Tury do Brasil",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "Desenvolve módulos eletrônicos para comandar vidros, retrovisores e outros acessórios de veículos.",
+    "tecnologias": [
+      "Eletrônica veicular",
+      "Automação",
+      "Controle de motores"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/turybrasil/",
+      "https://tury.com.br/downloads/catalogo_portugues_25_01_993_25012019.pdf#page=2"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 140,
+    "slug": "b2open-systems",
+    "nome": "B2Open Systems",
+    "unidades": [
+      {
+        "cidade": "São Carlos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Indústria"
+    ],
+    "resumo": "Oferece desenvolvimento, consultoria e treinamento para equipes que integram Linux a dispositivos embarcados.",
+    "tecnologias": [
+      "Linux embarcado",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://www.b2open.com/",
+      "https://www.linkedin.com/company/b2open/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 141,
+    "slug": "cerebra",
+    "nome": "Cerebra Sistemas de Controle",
+    "unidades": [
+      {
+        "cidade": "São Carlos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve protótipos, produtos eletrônicos e software de controle sob encomenda.",
+    "tecnologias": [
+      "Hardware",
+      "Software embarcado",
+      "Prototipagem"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/cerebra-sistemas-de-controle/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 142,
+    "slug": "delta-life-aredes-equipamentos",
+    "nome": "Delta Life (Aredes Equipamentos Hospitalares)",
+    "unidades": [
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde veterinária"
+    ],
+    "resumo": "Fabrica equipamentos para anestesia e monitoramento de animais em procedimentos veterinários.",
+    "tecnologias": [
+      "Anestesia inalatória",
+      "Monitoramento de pacientes"
+    ],
+    "fontes": [
+      "https://deltalife.com.br/collections/anestesia-e-ventiladores",
+      "https://www.linkedin.com/company/oficialdeltalife/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 143,
+    "slug": "embraer",
+    "nome": "Embraer",
+    "unidades": [
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Aeroespacial",
+      "Defesa"
+    ],
+    "resumo": "Projeta aeronaves e desenvolve equipamentos, sistemas de controle e software embarcado para aviação civil e militar.",
+    "tecnologias": [
+      "Aviônica",
+      "Software embarcado",
+      "Sistemas de controle"
+    ],
+    "fontes": [
+      "https://embraer.com/ede/pt/",
+      "https://www.linkedin.com/company/embraer/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 144,
+    "slug": "iacit-solucoes-tecnologicas",
+    "nome": "IACIT Soluções Tecnológicas",
+    "unidades": [
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Defesa",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve radares e sistemas eletrônicos de vigilância, meteorologia e auxílio à navegação.",
+    "tecnologias": [
+      "Radar",
+      "Radiofrequência",
+      "Processamento de sinais"
+    ],
+    "fontes": [
+      "https://www.iacit.com.br/",
+      "https://www.linkedin.com/company/iacit-technology-solutions/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 145,
+    "slug": "omega-7-systems",
+    "nome": "Omega7 Systems",
+    "unidades": [
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Indústria",
+      "Instrumentação"
+    ],
+    "resumo": "Fornece módulos de automação e desenvolve sistemas de teste e monitoramento de equipamentos industriais.",
+    "tecnologias": [
+      "Automação industrial",
+      "IoT",
+      "Sistemas de teste"
+    ],
+    "fontes": [
+      "https://www.omega7systems.com/",
+      "https://www.linkedin.com/company/omega7systems/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 146,
+    "slug": "alphacine",
+    "nome": "Alphacine",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Audiovisual",
+      "Design House"
+    ],
+    "resumo": "Desenvolve conversores de vídeo em FPGA e oferece serviços de projeto e montagem de placas eletrônicas.",
+    "tecnologias": [
+      "FPGA",
+      "Conversão de vídeo",
+      "PCB"
+    ],
+    "fontes": [
+      "https://www.alphacine.com.br/servi%C3%A7os",
+      "https://www.alphacine.com.br/about"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 147,
+    "slug": "alfa-instrumentos",
+    "nome": "Alfa Instrumentos",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Instrumentação",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve células de carga, indicadores eletrônicos e controladores para equipamentos de pesagem.",
+    "tecnologias": [
+      "Células de carga",
+      "Pesagem eletrônica",
+      "Automação"
+    ],
+    "fontes": [
+      "https://www.alfainstrumentos.com.br/",
+      "https://www.linkedin.com/company/alfainstrumentos/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 148,
+    "slug": "angoera-sistemas-eletronicos-ltda",
+    "nome": "Angoera Sistemas Eletrônicos",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve circuitos e software para produtos eletrônicos de clientes.",
+    "tecnologias": [
+      "Hardware",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/angoera/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 149,
+    "slug": "blockbit-teccnologia-ltda",
+    "nome": "Blockbit Tecnologia",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve equipamentos de segurança de rede com firewall e conectividade redundante para unidades distribuídas.",
+    "tecnologias": [
+      "Firewall",
+      "Redes",
+      "5G"
+    ],
+    "fontes": [
+      "https://www.blockbit.com/pt/blog/blockbit-lanca-nova-geracao-de-appliances-bbx-desenhada-para-o-mercado-brasileiro-e-potencializada-por-ia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 150,
+    "slug": "cm-comandos-lineares",
+    "nome": "CM Comandos Lineares",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia"
+    ],
+    "resumo": "Desenvolve sistemas de alimentação ininterrupta e proteção de energia para instalações críticas.",
+    "tecnologias": [
+      "Nobreaks",
+      "Eletrônica de potência"
+    ],
+    "fontes": [
+      "https://www.cmcomandos.com.br/nossa-historia/",
+      "https://www.linkedin.com/company/cm-comandos-lineares/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 151,
+    "slug": "condor-instruments",
+    "nome": "Condor Instruments",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve dispositivos vestíveis para registrar atividade e padrões de sono em estudos e aplicações clínicas.",
+    "tecnologias": [
+      "Actigrafia",
+      "Sensores",
+      "Dispositivos vestíveis"
+    ],
+    "fontes": [
+      "https://condorinst.com/pt/nossa-empresa/",
+      "https://www.linkedin.com/company/condorinst/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 152,
+    "slug": "dimep",
+    "nome": "DIMEP",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Automação comercial"
+    ],
+    "resumo": "Produz relógios de ponto e equipamentos de identificação e controle de acesso.",
+    "tecnologias": [
+      "Registro de ponto",
+      "Biometria",
+      "Controle de acesso"
+    ],
+    "fontes": [
+      "https://www.dimep.com.br/",
+      "https://www.linkedin.com/company/dimep/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 153,
+    "slug": "diebold-nixdorf",
+    "nome": "Diebold Nixdorf",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Meios de pagamento",
+      "Automação comercial"
+    ],
+    "resumo": "Desenvolve sistemas de autoatendimento bancário e equipamentos de ponto de venda para o varejo.",
+    "tecnologias": [
+      "Caixas eletrônicos",
+      "Terminais de autoatendimento",
+      "PDV"
+    ],
+    "fontes": [
+      "https://dieboldnixdorf.com.br/",
+      "https://www.linkedin.com/company/diebold/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 154,
+    "slug": "digicrom-analitica-ltda",
+    "nome": "Digimed (Digicrom Analítica)",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Instrumentação",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve analisadores e instrumentos digitais para medir pH, condutividade e outras propriedades de líquidos.",
+    "tecnologias": [
+      "Sensores eletroquímicos",
+      "Medição de pH",
+      "Condutividade"
+    ],
+    "fontes": [
+      "https://materiais.digimed.ind.br/ph",
+      "https://www.linkedin.com/company/digimed-instrumenta%C3%A7%C3%A3o-anal%C3%ADtica/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 155,
+    "slug": "digimat",
+    "nome": "Digimat",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Instrumentação",
+      "Indústria"
+    ],
+    "resumo": "Projeta e fabrica instrumentos para medir e controlar a vazão de fluidos em processos industriais.",
+    "tecnologias": [
+      "Medição de vazão",
+      "Controle de processos"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/digimat/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 156,
+    "slug": "easytech-tecnologia",
+    "nome": "Easytech Tecnologia",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Logística"
+    ],
+    "resumo": "Desenvolve dispositivos eletrônicos de segurança, como os armários inteligentes da linha Modulocker.",
+    "tecnologias": [
+      "Sistemas embarcados",
+      "Controle de acesso",
+      "IoT"
+    ],
+    "fontes": [
+      "https://www.easytech.com.br/",
+      "https://www.linkedin.com/company/easytech---sistema-solu-es-eletr-nicas/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 157,
+    "slug": "embedded-labworks",
+    "nome": "Embedded Labworks",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Design House",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve software embarcado e oferece consultoria e treinamento em Linux e programação de microcontroladores.",
+    "tecnologias": [
+      "Linux embarcado",
+      "Microcontroladores",
+      "Firmware"
+    ],
+    "fontes": [
+      "https://e-labworks.com/company/",
+      "https://www.linkedin.com/company/embedded-labworks/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 158,
+    "slug": "enablers",
+    "nome": "Enablers",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Indústria",
+      "Logística"
+    ],
+    "resumo": "Integra dispositivos IoT a soluções próprias e a projetos de coleta de dados operacionais para empresas.",
+    "tecnologias": [
+      "IoT",
+      "Aquisição de dados",
+      "Monitoramento remoto"
+    ],
+    "fontes": [
+      "https://enablers.com.br/",
+      "https://enablers.com.br/contact"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 159,
+    "slug": "excel-produtos-eletronicos-ltda",
+    "nome": "EXCELbr (Excel Produtos Eletrônicos)",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve calibradores digitais de pneus e equipamentos para controle de pressão em frotas.",
+    "tecnologias": [
+      "Medição de pressão",
+      "Controle digital"
+    ],
+    "fontes": [
+      "https://excelbr.com.br/nossa-historia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 160,
+    "slug": "fip",
+    "nome": "FIP Tacógrafos",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve e fabrica tacógrafos e dispositivos eletrônicos para registrar a operação de veículos de carga e passageiros.",
+    "tecnologias": [
+      "Tacógrafos",
+      "Registro de velocidade"
+    ],
+    "fontes": [
+      "https://www.tacografosfip.com.br/index.html"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 161,
+    "slug": "flexmedia",
+    "nome": "Flexmedia",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Audiovisual",
+      "Telecomunicações"
+    ],
+    "resumo": "Desenvolve conversores de vídeo e projetos personalizados de transmissão e integração audiovisual.",
+    "tecnologias": [
+      "Conversão de vídeo",
+      "Transmissão de vídeo"
+    ],
+    "fontes": [
+      "https://flexmedia.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 162,
+    "slug": "gertec",
+    "nome": "Gertec",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Meios de pagamento",
+      "Automação comercial"
+    ],
+    "resumo": "Desenvolve terminais de pagamento, leitores e totens de autoatendimento para o varejo.",
+    "tecnologias": [
+      "Terminais de pagamento",
+      "Autoatendimento",
+      "PDV"
+    ],
+    "fontes": [
+      "https://developer.gertec.com.br/",
+      "https://www.linkedin.com/company/gertec/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 163,
+    "slug": "globant",
+    "nome": "Globant",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Projetos para terceiros",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "Presta serviços de engenharia de software para veículos conectados e plataformas digitais de montadoras.",
+    "tecnologias": [
+      "Software automotivo",
+      "Conectividade veicular"
+    ],
+    "fontes": [
+      "https://www.globant.com/news/globant-announces-automotive-studio",
+      "https://www.globant.com/pt-br/sobre"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 164,
+    "slug": "infolev",
+    "nome": "Infolev",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Automação predial"
+    ],
+    "resumo": "Desenvolve quadros de comando e sistemas eletrônicos para operação e modernização de elevadores.",
+    "tecnologias": [
+      "Controle de elevadores",
+      "Acionamentos"
+    ],
+    "fontes": [
+      "https://infolev.com.br/empresa-de-elevadores"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 165,
+    "slug": "j-g-moriya",
+    "nome": "J.G. Moriya",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde"
+    ],
+    "resumo": "Fabrica e fornece equipamentos hospitalares para anestesia, oxigenoterapia e monitoramento de pacientes.",
+    "tecnologias": [
+      "Monitoramento de pacientes",
+      "Anestesia",
+      "Bombas de infusão"
+    ],
+    "fontes": [
+      "https://jgmoriya.com.br/",
+      "https://www.linkedin.com/company/jgmoriya/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 166,
+    "slug": "kantar",
+    "nome": "IBOPE (Fifty5Blue, antiga Kantar IBOPE Media)",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Mídia",
+      "Instrumentação"
+    ],
+    "resumo": "Utiliza medidores eletrônicos instalados em domicílios para coletar dados de audiência de televisão.",
+    "tecnologias": [
+      "Medição de audiência",
+      "Peoplemeter"
+    ],
+    "fontes": [
+      "https://www.fifty5blue.com/network/brazil",
+      "https://www.linkedin.com/company/kantaribopemedia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 167,
+    "slug": "ktk",
+    "nome": "KTK",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde"
+    ],
+    "resumo": "Desenvolve aparelhos de anestesia com controle de ventilação, leitura digital do fluxo de gases e monitoramento em tela.",
+    "tecnologias": [
+      "Anestesia",
+      "Ventilação pulmonar",
+      "Monitoramento de pacientes"
+    ],
+    "fontes": [
+      "https://www.ktk.ind.br/produtos/aparelhos-de-anestesia/",
+      "https://www.linkedin.com/company/ktk-ind-imp-exp-e-com-de-equip-med-ltda/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 168,
+    "slug": "magnamed",
+    "nome": "Magnamed",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      {
+        "cidade": "Cotia",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde"
+    ],
+    "resumo": "Desenvolve ventiladores pulmonares e analisadores de teste para equipamentos de suporte respiratório.",
+    "tecnologias": [
+      "Ventilação pulmonar",
+      "Sensores",
+      "Instrumentação"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/magnamed/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 169,
+    "slug": "ncr",
+    "nome": "NCR Voyix",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automação comercial",
+      "Meios de pagamento"
+    ],
+    "resumo": "Desenvolve software para pontos de venda e autoatendimento no varejo e em restaurantes.",
+    "tecnologias": [
+      "PDV",
+      "Autoatendimento",
+      "Integração de terminais"
+    ],
+    "fontes": [
+      "https://company.ncrvoyix.com/pt-br/hardware/point-of-sale",
+      "https://ncrvoyix.com/pt-br/about/locations"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 170,
+    "slug": "onboard-mobility-brasil-ltda",
+    "nome": "OnBoard Mobility Brasil",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Meios de pagamento"
+    ],
+    "resumo": "Desenvolve dispositivos de bilhetagem e câmeras com visão computacional para o transporte coletivo.",
+    "tecnologias": [
+      "Bilhetagem eletrônica",
+      "Visão computacional",
+      "Câmeras"
+    ],
+    "fontes": [
+      "https://onboard.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 171,
+    "slug": "pextron-controles-eletronicos",
+    "nome": "Pextron Controles Eletrônicos",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve relés digitais e sistemas de proteção, comando e supervisão de instalações elétricas.",
+    "tecnologias": [
+      "Relés de proteção",
+      "Controle de subestações",
+      "Supervisão"
+    ],
+    "fontes": [
+      "https://www.pextron.com/solucoes/",
+      "https://www.linkedin.com/company/pextron-controles-eletronicos/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 172,
+    "slug": "prodata-mobility-brasil",
+    "nome": "Prodata Mobility Brasil",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Meios de pagamento"
+    ],
+    "resumo": "Desenvolve validadores e sistemas de bilhetagem eletrônica para ônibus e outros meios de transporte público.",
+    "tecnologias": [
+      "Bilhetagem eletrônica",
+      "Validadores",
+      "Cartões sem contato"
+    ],
+    "fontes": [
+      "https://www.prodatamobility.com.br/quem-somos",
+      "https://www.linkedin.com/company/prodata-mobility-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 173,
+    "slug": "prolife-equipamentos-medicos-ltda",
+    "nome": "ProLife Equipamentos Médicos",
+    "unidades": [
+      {
+        "cidade": "Camanducaia",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saúde",
+      "Instrumentação"
+    ],
+    "resumo": "Fabrica monitores de sinais vitais, aparelhos de anestesia e polígrafos para exames de eletrofisiologia.",
+    "tecnologias": [
+      "Monitoramento de pacientes",
+      "Eletrofisiologia",
+      "Anestesia"
+    ],
+    "fontes": [
+      "https://prolife.com.br/quem-somos/",
+      "https://www.linkedin.com/company/oficialprolife/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 174,
+    "slug": "qualcomm",
+    "nome": "Qualcomm",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Telecomunicações",
+      "Eletrônica de consumo"
+    ],
+    "resumo": "Desenvolve plataformas de processamento e conectividade celular para dispositivos móveis e conectados.",
+    "tecnologias": [
+      "Sistemas em chip",
+      "5G",
+      "Inteligência artificial embarcada"
+    ],
+    "fontes": [
+      "https://www.qualcomm.com/company/locations/brazil",
+      "https://www.linkedin.com/company/qualcomm/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 175,
+    "slug": "renesas",
+    "nome": "Renesas Electronics Brasil",
+    "unidades": [
+      {
+        "cidade": "São Bernardo do Campo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Microeletrônica",
+      "Automotivo"
+    ],
+    "resumo": "Fornece microcontroladores e plataformas de desenvolvimento para eletrônica automotiva e industrial.",
+    "tecnologias": [
+      "Microcontroladores",
+      "Microprocessadores",
+      "Software embarcado"
+    ],
+    "fontes": [
+      "https://www.renesas.com/br/en/",
+      "https://www.linkedin.com/company/renesas/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 176,
+    "slug": "setis-automacao-e-sistemas-ltda",
+    "nome": "SETIS Automação e Sistemas",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Meios de pagamento",
+      "Automação comercial"
+    ],
+    "resumo": "Desenvolve software e drivers e integra terminais de pagamento e leitores de cartões a sistemas de automação.",
+    "tecnologias": [
+      "POS",
+      "PIN pad",
+      "Drivers",
+      "Cartões inteligentes"
+    ],
+    "fontes": [
+      "https://setis.com.br/homepage/",
+      "https://www.linkedin.com/company/setisbr/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 177,
+    "slug": "tecban",
+    "nome": "TecBan",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Meios de pagamento"
+    ],
+    "resumo": "Desenvolve e opera a plataforma de autoatendimento bancário que conecta os caixas eletrônicos da rede Banco24Horas.",
+    "tecnologias": [
+      "Caixas eletrônicos",
+      "Autoatendimento",
+      "Integração de terminais"
+    ],
+    "fontes": [
+      "https://www.tecban.com.br/sobre-nos",
+      "https://www.linkedin.com/company/tecban/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 178,
+    "slug": "st-microeletronics",
+    "nome": "STMicroelectronics",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Microeletrônica",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve microcontroladores, sensores e ferramentas para integrar a família STM32 a produtos eletrônicos.",
+    "tecnologias": [
+      "STM32",
+      "Microcontroladores",
+      "Sensores"
+    ],
+    "fontes": [
+      "https://www.st.com/content/st_com/en.html",
+      "https://www.linkedin.com/company/stmicroelectronics/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 179,
+    "slug": "technicolor",
+    "nome": "Vantiva (ex-Technicolor Connected Home)",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Telecomunicações",
+      "Eletrônica de consumo"
+    ],
+    "resumo": "A operação de dispositivos conectados da antiga Technicolor desenvolve gateways de banda larga e decodificadores para televisão.",
+    "tecnologias": [
+      "Gateways",
+      "Wi-Fi",
+      "Decodificadores de TV"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/vantiva/",
+      "https://www.vantiva.com/investor-center/regulated-information/technicolor-to-become-vantiva-in-the-third-quarter-of-2022/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 180,
+    "slug": "telematica-sistemas-inteligentes",
+    "nome": "Telemática Sistemas Inteligentes",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Automação predial"
+    ],
+    "resumo": "Fabrica dispositivos de controle de acesso e registro de ponto e sistemas eletrônicos de alerta sonoro.",
+    "tecnologias": [
+      "Sirenes eletrônicas",
+      "Controle de acesso",
+      "Registro de ponto"
+    ],
+    "fontes": [
+      "https://telematica.com.br/empresa/",
+      "https://telematica.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 181,
+    "slug": "trendx",
+    "nome": "Trendx Brasil (Assisfit)",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Esporte e saúde"
+    ],
+    "resumo": "Integra software de reconhecimento facial e monitoramento de treinos a equipamentos conectados, como esteiras e bicicletas Goper.",
+    "tecnologias": [
+      "Dispositivos conectados",
+      "Reconhecimento facial",
+      "Sensores"
+    ],
+    "fontes": [
+      "https://trendxbrasil.com/",
+      "https://www.linkedin.com/company/trendxbrasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 182,
+    "slug": "trilobit",
+    "nome": "Trilobit",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Segurança",
+      "Automação predial"
+    ],
+    "resumo": "Desenvolve equipamentos e software para identificar pessoas e controlar o acesso a instalações.",
+    "tecnologias": [
+      "Controle de acesso",
+      "Identificação eletrônica"
+    ],
+    "fontes": [
+      "https://www.trilobit.net.br/",
+      "https://www.linkedin.com/company/trilobitglobal/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 183,
+    "slug": "unicoba-energia-s-a",
+    "nome": "UCB Power (antiga Unicoba)",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      },
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "Extrema",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Energia"
+    ],
+    "resumo": "Desenvolve baterias e sistemas de armazenamento de energia para aplicações estacionárias e móveis.",
+    "tecnologias": [
+      "Baterias de lítio",
+      "Armazenamento de energia",
+      "BESS"
+    ],
+    "fontes": [
+      "https://www.linkedin.com/company/ucbpower/",
+      "https://ucbpower.com.br/wp-content/uploads/2024/06/Catalog-UCB-MIGDI.pdf#page=6"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 184,
+    "slug": "vagon",
+    "nome": "Vagon Tecnologia e Desenvolvimento",
+    "unidades": [
+      {
+        "cidade": "São Paulo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Design House",
+      "Indústria"
+    ],
+    "resumo": "Desenvolve dispositivos IoT para rastrear ativos, medir variáveis e automatizar operações, além de executar projetos para clientes.",
+    "tecnologias": [
+      "IoT",
+      "Hardware",
+      "Sistemas embarcados"
+    ],
+    "fontes": [
+      "https://vagon-eletronica.com.br/contatos",
+      "https://vagon-eletronica.com.br/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 185,
+    "slug": "flash-engenharia",
+    "nome": "Flash Engenharia",
+    "unidades": [
+      {
+        "cidade": "Sorocaba",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Transportes",
+      "Segurança"
+    ],
+    "resumo": "Desenvolve sinalizadores luminosos, sirenes e comandos eletrônicos para veículos de emergência e outras aplicações especiais.",
+    "tecnologias": [
+      "LED",
+      "Sinalização audiovisual",
+      "Eletrônica veicular"
+    ],
+    "fontes": [
+      "https://flashengenharia.com.br/",
+      "https://www.linkedin.com/company/flashengenharia/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 186,
+    "slug": "stattus-4",
+    "nome": "Stattus4",
+    "unidades": [
+      {
+        "cidade": "Sorocaba",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Saneamento",
+      "Instrumentação"
+    ],
+    "resumo": "Analisa o ruído captado em redes de abastecimento para identificar indícios de vazamentos de água.",
+    "tecnologias": [
+      "Sensores acústicos",
+      "Processamento de sinais",
+      "Inteligência artificial"
+    ],
+    "fontes": [
+      "https://stattus4.com/",
+      "https://www.linkedin.com/company/stattus4/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 187,
+    "slug": "lg",
+    "nome": "LG Electronics Brasil",
+    "unidades": [
+      {
+        "cidade": "Manaus",
+        "uf": "AM"
+      },
+      {
+        "cidade": "Fazenda Rio Grande",
+        "uf": "PR"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Eletrônica de consumo",
+      "Eletrodomésticos"
+    ],
+    "resumo": "Fabrica eletrônicos em Manaus e mantém em Fazenda Rio Grande um núcleo de pesquisa e desenvolvimento voltado a refrigeradores.",
+    "tecnologias": [
+      "Refrigeração",
+      "TV digital",
+      "Controle eletrônico"
+    ],
+    "fontes": [
+      "https://www.lg.com/br/sobre-a-lg/press-media/lg-inaugura-fabrica-de-geladeiras-no-parana/",
+      "https://www.linkedin.com/company/lg-electronics-brasil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 188,
+    "slug": "elsys",
+    "nome": "Elsys",
+    "unidades": [
+      {
+        "cidade": "Valinhos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Ambos",
+    "setores": [
+      "Telecomunicações",
+      "Automação residencial"
+    ],
+    "resumo": "Desenvolve receptores de televisão, equipamentos de acesso à internet e soluções para casas conectadas.",
+    "tecnologias": [
+      "Receptores de TV",
+      "Comunicação sem fio",
+      "IoT"
+    ],
+    "fontes": [
+      "https://www.elsys.com.br/",
+      "https://www.linkedin.com/company/elsysoficial/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 189,
+    "slug": "toradex-brasil",
+    "nome": "Toradex Brasil",
+    "unidades": [
+      {
+        "cidade": "Campinas",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Indústria",
+      "Informática"
+    ],
+    "resumo": "Oferece módulos de computação ARM e Linux embarcado e mantém em Valinhos uma equipe de engenharia de aplicação para apoiar a integração dos módulos.",
+    "tecnologias": [
+      "Módulos de computação",
+      "ARM",
+      "Linux embarcado",
+      "Torizon"
+    ],
+    "fontes": [
+      "https://www.toradex.com/pt-br/",
+      "https://www.linkedin.com/company/toradex/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 190,
+    "slug": "nidec-ex-omron-automotive",
+    "nome": "Nidec Mobility Brasil (ex-Omron Automotive)",
+    "unidades": [
+      {
+        "cidade": "Vinhedo",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Automotivo"
+    ],
+    "resumo": "Pesquisa, desenvolve e fabrica sistemas e componentes eletrônicos automotivos na unidade de Vinhedo.",
+    "tecnologias": [
+      "Eletrônica veicular",
+      "Sensores",
+      "Módulos de controle"
+    ],
+    "fontes": [
+      "https://www.nidec.com/en/worldwide_new/rd/nidec-mobility-brazil/",
+      "https://www.linkedin.com/company/nidec-mobility-brazil/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 191,
+    "slug": "eve-air-mobility",
+    "nome": "Eve Air Mobility",
+    "unidades": [
+      {
+        "cidade": "São José dos Campos",
+        "uf": "SP"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Aeroespacial",
+      "Transportes"
+    ],
+    "resumo": "Desenvolve aeronaves elétricas de decolagem e pouso vertical em um projeto originado na Embraer-X.",
+    "tecnologias": [
+      "eVTOL",
+      "Propulsão elétrica",
+      "Sistemas de controle"
+    ],
+    "fontes": [
+      "https://www.eveairmobility.com/meet-eve/",
+      "https://www.linkedin.com/company/eveairmobility/"
+    ],
+    "revisado_em": "2026-12-18"
+  },
+  {
+    "id": 192,
+    "slug": "ponta-agro",
+    "nome": "Ponta Agro (GA e Intergado)",
+    "unidades": [
+      {
+        "cidade": "Betim",
+        "uf": "MG"
+      }
+    ],
+    "atuacao": "Produto próprio",
+    "setores": [
+      "Agronegócio",
+      "Instrumentação"
+    ],
+    "resumo": "Desenvolve cochos eletrônicos e balanças de pesagem voluntária para medir o consumo e o desempenho individual dos animais.",
+    "tecnologias": [
+      "Pesagem eletrônica",
+      "Pecuária de precisão",
+      "Monitoramento de consumo"
+    ],
+    "fontes": [
+      "https://www.pontaagro.com/",
+      "https://www.pontaagro.com/quem-somos",
+      "https://www.linkedin.com/company/intergado/"
+    ],
+    "revisado_em": "2026-12-18"
+  }
+]
