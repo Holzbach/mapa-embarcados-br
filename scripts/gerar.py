@@ -20,7 +20,7 @@ UFS = {
     "SE": "Sergipe", "SP": "São Paulo", "TO": "Tocantins",
 }
 TIPOS = {"Produto próprio", "Projetos para terceiros", "Ambos"}
-CAMPOS = {"id", "nome", "unidades", "atuacao", "setores", "resumo", "tecnologias", "fontes", "revisado_em"}
+CAMPOS = {"id", "slug", "nome", "unidades", "atuacao", "setores", "resumo", "tecnologias", "fontes", "revisado_em"}
 
 
 def normalizar(texto):
@@ -39,8 +39,9 @@ def texto(valor):
 
 def validar(ficha):
     conferir(isinstance(ficha, dict) and set(ficha) - {"pendencias"} == CAMPOS, "campos ausentes ou desconhecidos")
-    conferir(texto(ficha["id"]) and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", ficha["id"]),
-             "id inválido (exemplo: ie-tecnologia)")
+    conferir(type(ficha["id"]) is int and ficha["id"] > 0, "id deve ser um inteiro positivo")
+    conferir(texto(ficha["slug"]) and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", ficha["slug"]),
+             "slug inválido (exemplo: ie-tecnologia)")
     pendencias = ficha.get("pendencias", [])
     conferir(isinstance(pendencias, list) and all(map(texto, pendencias)), "revise as pendências")
     for campo in ("nome", "revisado_em"):
@@ -81,14 +82,20 @@ def carregar():
              "há fichas no diretório antigo empresas/. Migre os registros para empresas.json")
     fichas = json.loads(arquivo.read_text(encoding="utf-8"))
     conferir(isinstance(fichas, list), "empresas.json deve conter uma lista de empresas")
-    ids, nomes = set(), set()
+    ids, slugs, nomes = set(), set(), set()
     for posicao, ficha in enumerate(fichas, 1):
         try:
+            # No formato anterior, o id textual também identificava o cartão no HTML.
+            if isinstance(ficha, dict) and "slug" not in ficha and isinstance(ficha.get("id"), str):
+                ficha["slug"] = ficha["id"]
+                ficha["id"] = posicao
             validar(ficha)
             nome = normalizar(ficha["nome"])
             conferir(ficha["id"] not in ids, f"id repetido: {ficha['id']}")
+            conferir(ficha["slug"] not in slugs, f"slug repetido: {ficha['slug']}")
             conferir(nome not in nomes, f"empresa repetida: {ficha['nome']}")
             ids.add(ficha["id"])
+            slugs.add(ficha["slug"])
             nomes.add(nome)
         except ValueError as erro:
             raise ValueError(f"empresas.json, empresa {posicao} — {erro}") from erro
@@ -116,7 +123,7 @@ def cartao(f):
     tags = "".join(f"<li>{escape(tag)}</li>" for tag in f["tecnologias"])
     links = " · ".join(f'<a href="{escape(url)}">Fonte {i}</a>' for i, url in enumerate(f["fontes"], 1))
     data = date.fromisoformat(f["revisado_em"]).strftime("%d/%m/%Y")
-    return f"""<article id="{f['id']}" data-ufs="{atributo([u['uf'] for u in f['unidades']])}" data-setores="{atributo(setores)}" data-tipo="{tipo}">
+    return f"""<article id="{f['slug']}" data-ufs="{atributo([u['uf'] for u in f['unidades']])}" data-setores="{atributo(setores)}" data-tipo="{tipo}">
   <p class="local">{escape(" · ".join(locais(f)))}</p>
   <h3>{escape(f['nome'])}</h3>
   <p class="tipo">{tipo}</p>

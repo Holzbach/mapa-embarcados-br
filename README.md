@@ -6,7 +6,7 @@ Conheça as equipes que desenvolvem hardware, firmware e software embarcado no B
 
 <!-- catalogo:inicio -->
 
-[Amazonas (10)](CATALOGO.md#uf-am) · [Ceará (2)](CATALOGO.md#uf-ce) · [Distrito Federal (1)](CATALOGO.md#uf-df) · [Espírito Santo (2)](CATALOGO.md#uf-es) · [Minas Gerais (49)](CATALOGO.md#uf-mg) · [Paraná (10)](CATALOGO.md#uf-pr) · [Pernambuco (3)](CATALOGO.md#uf-pe) · [Rio de Janeiro (3)](CATALOGO.md#uf-rj) · [Rio Grande do Norte (1)](CATALOGO.md#uf-rn) · [Rio Grande do Sul (6)](CATALOGO.md#uf-rs) · [Santa Catarina (10)](CATALOGO.md#uf-sc) · [São Paulo (136)](CATALOGO.md#uf-sp)
+[Amazonas (12)](CATALOGO.md#uf-am) · [Ceará (2)](CATALOGO.md#uf-ce) · [Distrito Federal (1)](CATALOGO.md#uf-df) · [Minas Gerais (47)](CATALOGO.md#uf-mg) · [Paraná (13)](CATALOGO.md#uf-pr) · [Pernambuco (3)](CATALOGO.md#uf-pe) · [Rio de Janeiro (2)](CATALOGO.md#uf-rj) · [Rio Grande do Norte (1)](CATALOGO.md#uf-rn) · [Rio Grande do Sul (6)](CATALOGO.md#uf-rs) · [Rondônia (1)](CATALOGO.md#uf-ro) · [Santa Catarina (7)](CATALOGO.md#uf-sc) · [São Paulo (114)](CATALOGO.md#uf-sp)
 
 <!-- catalogo:fim -->
 
